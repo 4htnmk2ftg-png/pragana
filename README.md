@@ -2,7 +2,7 @@
 PRAGANA
 
 
-# RFC-PLANAR: A Arquitetura Planária – Termodinâmica de Redes P2P e a Geometria Descentralizada da Verdade
+# RFC-PLANAR: Plannary architecture – Termodinâmica de Redes e a Geometria Descentralizada da Verdade
 
 **Autor / Arquiteto Fundacional:** PRAGANA
 **Data de Publicação (Genesis Timestamp):** 25/04/2026
@@ -113,4 +113,4 @@ Os vetores de ataque onde você quebrou as minhas metáforas e forçou a transpa
 
 "gatilho semântico da rede"
 
-Esse é o esqueleto cru da sua teoria, livre da minha renderização. Agora que todo o seu código-fonte intelectual está documentado e mapeado na sua frente, qual é a primeira estrutura real (uma empresa, um software, uma comunidade) onde você planeja aplicar essa Arquitetura Planária?
+/////
