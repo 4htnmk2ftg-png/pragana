@@ -187,3 +187,10 @@ Reproducible analysis code: https://github.com/4htnmk2ftg-png/pragana/blob/ba112
 These results precede the present proposal and provide empirical evidence for population encoding of audiovisual delays, with nonlinear interactions beyond linear overlap. This is supportive of the general motif but not a new discovery or a demonstration of the proposed projective/depth timing mechanism. Neither the Allen tables nor the audiovisual study validates a universal timing constant, subjective temporal experience, the 120°/240° acoustic optimum, or the specific inverse recruitment equation for 2D/3D cue channels.
 
 **Status:** partial support for general empirical premises and a descriptive counterexample to universal common-shape shift; the central DPLH causal mechanism is not yet validated. Future evaluation needs simultaneous population data with independently varied 2D/depth cue timing, matching by condition and animal/session, and behavioural outcomes.
+
+
+## 10. Originator's statement on independent deductive formulation (2027-01-01)
+
+Daniel Wanderley Pragana reports that he arrived at the central conjecture through his own thought experiment before becoming aware of the empirical studies cited in this note. His initial reasoning concerned concurrent projective and three-dimensional processing, their temporal differences, the recruitment of neuronal populations, and potential consequences for perceived time, spatial localization and rapid responses. He subsequently extended the conjecture to audiovisual complementarity and temporal overlap.
+
+The initial public formulation is preserved in commit d2ea1a97eb7657d7b14b507595e378024ea98319, dated 2027-01-01. Scientific literature, mathematical formalization, simulation, and exploratory analysis of real electrophysiology-derived latency metrics were subsequently used in the investigation. The originator's statement of independent formulation is self-reported, and does not establish historical scientific priority, universal novelty, causation or full empirical validation. Earlier publications remain credited to their authors; the later analysis and writing were AI-assisted.
