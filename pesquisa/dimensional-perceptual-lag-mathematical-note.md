@@ -194,3 +194,35 @@ These results precede the present proposal and provide empirical evidence for po
 Daniel Wanderley Pragana reports that he arrived at the central conjecture through his own thought experiment before becoming aware of the empirical studies cited in this note. His initial reasoning concerned concurrent projective and three-dimensional processing, their temporal differences, the recruitment of neuronal populations, and potential consequences for perceived time, spatial localization and rapid responses. He subsequently extended the conjecture to audiovisual complementarity and temporal overlap.
 
 The initial public formulation is preserved in commit d2ea1a97eb7657d7b14b507595e378024ea98319, dated 2027-01-01. Scientific literature, mathematical formalization, simulation, and exploratory analysis of real electrophysiology-derived latency metrics were subsequently used in the investigation. The originator's statement of independent formulation is self-reported, and does not establish historical scientific priority, universal novelty, causation or full empirical validation. Earlier publications remain credited to their authors; the later analysis and writing were AI-assisted.
+
+
+## 11. Stereopsis-specific empirical evidence and identified datasets (2027-01-01)
+
+Purpose: assess the premise of different temporal availability of projective/monoscopic and binocular-depth information against real stereoscopic experiments. Numbers below are published results, not independently recalculated from raw recordings.
+
+### Humans: EEG recorded during 2D/3D discrimination
+
+Duan, Thatte, Yaklovleva & Norcia (2021), NeuroImage 237:118139, https://doi.org/10.1016/j.neuroimage.2021.118139, presented monoscopic and stereoscopic image versions and examined disparity-contingent EEG responses. Fig. 7 (N=50) showed disparity-related response emerging at about 100 ms after stimulus onset, with the initial image response about 50 ms earlier (reported relative delay approximately 50 ms). Repeated-measures correlations of disparity-contingent global field power (GFP) with 2D/3D discrimination accuracy were r=0.36 (150–300 ms) and r=0.40 (300–500 ms), both p<0.001. The earlier 50–100 ms response did not significantly predict accuracy (r=−0.09, p>0.05). GFP is a scalp field measure, not a count of recruited or depolarized neurons. These observations do not prove that latency differences cause time perception or that increasing overlap causes awareness.
+
+The authors archived EEG data/stimuli at https://osf.io/hqgvf/. The files were identified but not accessible for independent analysis in this session.
+
+### Macaque: extracellular recordings during stereograms
+
+*Specialized contributions of mid-tier stages of dorsal and ventral pathways to stereoscopic processing in macaque* (2021), eLife 10:e58749, https://doi.org/10.7554/eLife.58749, Fig. 8, compared 83 MT units and 78 V4 units during correlated random-dot stereograms. The authors report half-amplitude latency of signed disparity discrimination index (sDDI) of 78 ms and 101 ms, respectively (difference 23 ms, relative increase 29.5%; p=0.0083). Final amplitudes were 0.18 and 0.13 (p<0.0001). sDDI is a population-averaged disparity selectivity measure based on 10 ms bins, not a first-spike latency or recruitment count. Both populations process binocular disparity; this is not a specific 2D-versus-3D comparison. Figure 8 aggregate time-series file: https://cdn.elifesciences.org/articles/58749/elife-58749-fig8-data1-v2.csv . Retrieval was unsuccessful; no independent fit or reanalysis is claimed.
+
+### Earlier comparisons and counterevidence
+
+Duan et al. (discussion) cite Durand, Celebrini & Trotter (2007), https://doi.org/10.1093/cercor/bhl050: mean disparity-selectivity delay of 77 ms relative to cell image-response onset compared to 9 ms for orientation (descriptive difference 68 ms). Duan et al. also summarize a macaque V2 study with an initial image response ~30 ms and divergence by disparity ~125 ms (~95 ms difference). These are secondary reported comparisons, not direct analyses by the present investigators. Caziot et al. (2015), https://doi.org/10.1037/xhp0000066, observed similar initial behavioral availability of disparity and luminance, though accuracy evolved differently. A positive universal 2D→3D delay is not established.
+
+The above 23, ~50, 68 and ~95 ms values have different endpoints/species/stimuli and must not be pooled as a common physiological constant.
+
+### Candidate data resources
+
+- Human 2D/3D EEG and stimuli: https://osf.io/hqgvf/ (highest direct relevance).
+- Population time courses of MT and V4 sDDI: https://doi.org/10.7554/eLife.58749 Fig. 8 source CSV (aggregate, not spike trains).
+- Macaque scene segmentation responses to luminance, texture, motion and disparity: https://doi.org/10.6078/D1313P (approximately 104 MB MAT file; portal requires login to download).
+- Disparity tuning of 1,007 V1/V2/MT neurons: https://github.com/eacooper/FisherInformationInV1V2MT_PLOSCB associated with https://doi.org/10.1371/journal.pcbi.1011783. Useful for selectivity, but pooled firing-rate tuning data cannot alone identify temporal recruitment or latency.
+
+### Conclusion
+
+Specific existing empirical evidence supports a relative timing difference and association of disparity-related neural activity with perceptual performance. The specific proposed Pragana recruitment code, causal role in temporal perception/rapid responses, acoustic sectors, and direct out-of-sample prediction from raw stereoscopic recordings remain unvalidated. The independently reported origin of the thought experiment is preserved without claiming priority for previously published experimental findings. Technical review assisted by AI.
