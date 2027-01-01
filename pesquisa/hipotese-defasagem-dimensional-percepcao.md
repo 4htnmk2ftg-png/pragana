@@ -87,3 +87,29 @@ Referências de contexto (não demonstram a hipótese):
 - Optimal decoding of correlated neural population responses in the primate visual cortex. https://pmc.ncbi.nlm.nih.gov/articles/PMC1851689/
 
 Redação técnica assistida por IA. Validação matemática condicional e proposta experimental; nenhuma validação empírica ou prioridade científica reivindicada.
+
+
+## Adendo 1.2 — Complementaridade audiovisual e sobreposição temporal (01/01/2027)
+
+Formulações do proponente Daniel Wanderley Pragana: a geometria auricular favoreceria sons vindos das “4 e 8” horas; “quanto maior a sobreposicao de impulsos maior a probabilidade de percepcao”.
+
+**Geometria.** Num plano horizontal com azimute 0° à frente, seja W a largura do setor frontal de sobreposição visual binocular, centrado em 0°. O arco complementar mede 360°−W. Dividi-lo em dois setores iguais e escolher seus centros minimiza a maior distância angular a um dos dois centros, se a cobertura for uniforme e o custo crescer com a distância angular. Os centros são 90°+W/4 e 270°−W/4; o pior desvio angular é (360°−W)/4. Com W=120°, obtêm-se 120° (4h) e 240° (8h), cada setor medindo 120°. Essa é uma simetria geométrica condicional, não prova de que a anatomia auricular esteja otimizada nesses ângulos. A visão monocular periférica se estende além do setor binocular; se W representasse todo o campo visual horizontal (180–200°), os centros seriam 135–140° e 220–225°. Além disso, profundidade também pode ser inferida por pistas monoculares.
+
+**Acústica.** No modelo esférico de Woodworth, com raio da cabeça a=87,5 mm e velocidade do som c=343 m/s, a magnitude da diferença interaural de chegada em azimute θ∈[0,π] é (a/c)(b+sin b), com b=min(θ,π−θ). A 120° e 240° o módulo é cerca de 488 µs, com sinais opostos; a 90°/270° é 656 µs, e a 60°/300° também é 488 µs. Portanto, 120°/240° não maximizam a diferença interaural e esta isoladamente não resolve a ambiguidade frente-trás. O ganho auricular real exige HRTFs medidas por frequência, direção e indivíduo; não foi medido nesta análise. A hipótese testável é que a complementaridade angular possa proporcionar vantagem comportamental para localização/detecção audiovisual, particularmente fora do campo binocular, mesmo sem um máximo de amplificação acústica.
+
+**Sobreposição e probabilidade.** Sejam u₁(t)=A₁ exp(−t/τ) para t≥0 (zero antes) e u₂(t)=A₂ exp(−(t−δ)/τ) para t≥δ (zero antes), com amplitudes positivas, τ>0 e δ≥0. O produto integrado, normalizado pelo valor com início simultâneo, é O(δ)=exp(−δ/τ), com O∈[0,1]. No instante logo após a segunda chegada, a soma é S(δ)=A₂+A₁O(δ). Num modelo de decisão com limiar θ₀ e ruído gaussiano aditivo de desvio σ>0, a probabilidade de cruzamento do limiar nesse instante é
+
+    P = Φ((A₂ + A₁ O − θ₀)/σ).
+
+A derivada em relação a O, mantendo os demais parâmetros fixos, é (A₁/σ) φ((A₂+A₁O−θ₀)/σ)>0, onde Φ e φ são a CDF e densidade normal padrão. Isto demonstra que, sob somação excitatória, decodificação por limiar e ruído fixo, maior sobreposição aumenta a probabilidade modelada de detecção. Não prova percepção consciente nem uma relação universal. Entradas inibitórias, sinais conflitantes, saturação, adaptação, atenção e ruído correlacionado podem modificar ou inverter a relação. Sobreposição é complementar ao mecanismo de vantagem temporal: uma chegada precoce pode antecipar a resposta, enquanto a coincidência pode aumentar a evidência integrada.
+
+**Teste:** apresentar estímulos audiovisuais de igual intensidade e coerência espacial em azimutes pré-especificados (incluindo 60°, 90°, 120°, 135°, 150° e seus espelhos) e variar de forma aleatória a assincronia. Medir HRTFs, campo visual individual, atividade populacional, sensibilidade de detecção d′ com ensaios sem alvo, erros de localização e tempos de resposta. Testar o deslocamento dos centros previstos em função de W; comparar modelos de cobertura geométrica, HRTF, somação/coativação, corridas de canais independentes e modelos baseados em marcadores temporais. A desigualdade do modelo de corrida F_AV(t)≤min(1,F_A(t)+F_V(t)) sob invariância de contexto serve como referência para distinguir efeitos de redundância de evidência de coativação. Não confundir tempo de resposta com percepção consciente.
+
+Referências de contexto:
+- Campo visual total: https://www.ncbi.nlm.nih.gov/books/NBK207559/
+- Sobreposição binocular aproximada: https://api.pageplace.de/preview/DT0400.9781439865491_A38252973/preview-9781439865491_A38252973.pdf
+- Modelo de Woodworth: https://pmc.ncbi.nlm.nih.gov/articles/PMC3985894/
+- Amplificação direcional da orelha externa: https://pubmed.ncbi.nlm.nih.gov/2054541/
+- Detecção audiovisual e assincronia: https://pmc.ncbi.nlm.nih.gov/articles/PMC6688765/
+
+A análise estabelece coerência sob premissas explícitas e predições refutáveis; não comprova um ótimo acústico anatômico, causalidade neural ou ineditismo.
