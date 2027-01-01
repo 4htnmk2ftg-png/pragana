@@ -59,3 +59,31 @@ A possível contribuição específica desta proposta é a investigação integr
 ## Autoria
 
 A formulação original é atribuída a Daniel Wanderley Pragana; a organização técnica e a redação foram auxiliadas por inteligência artificial. Este registro público documenta a divulgação da proposta, sem alegar validação, revisão por pares, exclusividade jurídica sobre a ideia abstrata ou prioridade científica comprovada. Nenhuma licença aberta adicional é concedida por este documento.
+
+
+## Adendo 1.1 — Recrutamento populacional como código temporal (01/01/2027)
+
+**Esclarecimento do proponente, Daniel Wanderley Pragana:** “no volume de neuronios ativado!!!”. A proposta refere-se à população de neurônios recrutados, e não à amplitude da despolarização individual.
+
+Sejam P e D populações funcionais associadas a pistas projetivas e de profundidade, possivelmente sobrepostas. Para cada população i, defina-se a latência de início L_i, a quantidade de neurônios recrutáveis M_i e a distribuição cumulativa F_i dos tempos de recrutamento após L_i, com F_i(s)=0 para s≤0. O valor esperado do número cumulativo de neurônios que atingiram um critério de ativação até t é C_i(t)=M_i F_i(t−L_i). A contagem não equivale à amplitude de um potencial de ação, à quantidade instantânea de neurônios ativos ou ao volume anatômico medido por fMRI.
+
+Sob M_P=M_D=M e F_P=F_D=F não decrescente, L_P<L_D implica C_P(t)≥C_D(t), com desigualdade estrita enquanto F(t−L_P)>F(t−L_D). Essa é uma consequência matemática condicional, não uma demonstração de igualdade das populações no cérebro.
+
+Para F(s)=1−exp(−s/τ), s>0, com Δ=L_D−L_P>0 e t≥L_D, as frações recrutadas f_i=C_i/M permitem recuperar a defasagem:
+
+    Δ = τ ln[(1−f_D)/(1−f_P)].
+
+A identidade exige a mesma constante τ, critérios comparáveis, M conhecidos e frações abaixo da saturação. Ela propõe um possível código populacional de intervalo, mas não prova que o cérebro compute esse logaritmo nem que Δ constitua um relógio geral.
+
+Exemplo puramente simulado: M=1000, τ=20 ms, L_P=0, L_D=20 ms. Aos 40 ms, C_P≈865 e C_D≈632; diferença ≈233. A partir das frações exatas, a equação devolve 20 ms.
+
+Para populações com duração de ativação finita h, um modelo simples para número simultaneamente ativo é A_i(t)=M_i[F_i(t−L_i)−F_i(t−L_i−h)]. Nesse caso, chegar primeiro não garante mais neurônios simultaneamente ativos em todos os instantes. Diferenças de tamanho, ganho, inibição, duração ou sobreposição também podem inverter a comparação. Um volume físico só pode ser estimado com medidas espaciais e densidade celular apropriadas; sinais de EEG, fMRI e imagem óptica não são contagens diretas de células.
+
+**Predição experimental:** manipular seletivamente o atraso entre pistas projetivas e de profundidade, calibrar separadamente curvas de recrutamento, medir latências e recrutamento populacional por métodos neurofisiológicos adequados e testar se um decodificador populacional recupera atrasos novos em dados independentes. Controlar contraste, atenção, intensidade, inibição, adaptação, sobreposição das populações e duração da ativação. Comparar modelos com e sem latência e com curvas de recrutamento distintas. Se o desequilíbrio não predizer o atraso após esses controles, a hipótese específica será enfraquecida.
+
+Referências de contexto (não demonstram a hipótese):
+- Optimal Temporal Decoding of Neural Population Responses in a Reaction-Time Visual Detection Task. https://doi.org/10.1152/jn.00698.2007
+- The stimulus-evoked population response in visual cortex of awake monkey is a propagating wave. https://pmc.ncbi.nlm.nih.gov/articles/PMC4015334/
+- Optimal decoding of correlated neural population responses in the primate visual cortex. https://pmc.ncbi.nlm.nih.gov/articles/PMC1851689/
+
+Redação técnica assistida por IA. Validação matemática condicional e proposta experimental; nenhuma validação empírica ou prioridade científica reivindicada.
