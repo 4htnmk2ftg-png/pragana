@@ -3,72 +3,61 @@
 **Can an assistant preserve several compatible meanings in one reply without inventing intent?**
 
 Daniel Wanderley Pragana · Recife, Brazil · 1 January 2027  
-Exploratory, AI-assisted study of Brazilian Portuguese dialogue · [Resumo em português](#resumo-em-português)
+[Resumo em português](#resumo-em-português) · [Methods and code](expanded/README.md) · [Original 118-pair pilot](PILOT.md)
 
-An assistant can understand a request and miss what the speaker is doing by making it. Consider a constructed example in Portuguese, *“Aqui, ‘chefe’ é só um jeito de chamar alguém, chefe.”* The speaker explains a local form of address and uses it in the very same sentence. Both observations have textual evidence. Concluding that the speaker admires the listener would require more evidence.
+## From 118 to 1,002 message pairs
 
-I call this coexistence of meanings *multibiguidade simultânea*. The question is whether asking a model to look for compatible meanings improves what it expresses in a short answer, after accounting for unsupported claims.
+I added 884 pairs from my available ChatGPT history and reran both instructions on all 1,002 pairs, an **8.49-fold increase in sample size**. The simultaneous-reading instruction recovered **99 more reference units** and made **24 fewer unsupported attributions**. Its mean net advantage was **+0.123 points per pair** (95% block bootstrap interval **+0.092 to +0.154**).
 
-## Results
+The difference was statistically significant in an exploratory, two-sided randomization test of the assigned prompts (**p < 0.001**). This is a result for this evaluation. All messages came from one speaker. AI agents wrote the references and judged the summaries, with no independent human validation.
 
-Across 118 message pairs, the simultaneous prompt recovered **five additional units** and made **two additional unsupported attributions**. At one point per attribution, its net advantage was **3 points across 118 pairs**. The estimate is small and inconclusive.
-
-| Measure | Dominant reading | Simultaneous reading |
+| Outcome | Dominant reading | Simultaneous reading |
 |---|---:|---:|
-| Reference units matched, out of 264 | 250 (94.7%) | 255 (96.6%) |
-| Mean units matched per response | 2.12 | 2.16 |
-| Missed units | 14 | 9 |
-| Unsupported attributions | 8 | 10 |
-| Net points | 242 | 245 |
-| Mean net points per pair | 2.05 | 2.08 |
-| All units captured without unsupported claims | 99 | 101 |
-| Higher net score, out of 118 pairs | 7 | 10 |
+| Matched units out of 2,594 | 2,254 | 2,353 |
+| Coverage | 86.9% | 90.7% |
+| Missed units | 340 | 241 |
+| Unsupported attributions | 103 | 79 |
+| Net points | 2,151 | 2,274 |
+| Complete summaries without unsupported claims | 679 | 765 |
+| Higher net score | 46 | 152 |
+| Mean words per summary | 18.4 | 18.7 |
 
-There were **101 ties**. The mean paired difference was +0.025 points, with a descriptive 95% bootstrap interval of **−0.042 to +0.093**. The interval includes zero.
+**804 of 1,002 pairs tied.** The coverage difference was 3.82 percentage points. Relative to the dominant reading, omissions fell by 29.1% and unsupported attributions by 23.3%. These are changes in counts. They do not identify which particular errors a different instruction would eliminate in a new conversation.
 
-| Exact number of units | Pairs with this many reference units | Dominant responses matching this many | Simultaneous responses matching this many |
-|---:|---:|---:|---:|
-| 1 | 13 | 20 | 17 |
-| 2 | 73 | 70 | 72 |
-| 3 | 26 | 24 | 24 |
-| 4 | 3 | 2 | 3 |
-| 5 | 3 | 2 | 2 |
+## What the study measures
 
-In the 105 pairs with at least two reference units, the simultaneous reading captured two or more in 101 cases, compared with 98 for the dominant reading. Requiring zero unsupported attributions reduced those counts to 93 and 91. In the 13 single-unit pairs, both prompts matched all units, but the simultaneous prompt added two unsupported claims. This subgroup observation needs independent testing.
+Consider this constructed Portuguese example. *“Aqui, ‘chefe’ é só um jeito de chamar alguém, chefe.”* The speaker explains a form of address while using it. Both meanings have evidence. Inferring admiration would go beyond the words.
 
-## Study design
+The dominant prompt asked for the most likely interpretation and allowed several aspects. The simultaneous prompt explicitly sought compatible meanings that could coexist. Both saw the same two user messages and short context. One point was awarded per reference unit recovered and one deducted per unsupported attribution.
 
-1. **Material.** The sample contains 118 selected pairs of user messages, each with a short context. Both strategies saw both messages. Several pairs may come from the same conversation. The sample reflects one user's interactions.
-2. **Generation.** Two AI agents each wrote 118 summaries. Assignment was randomized across pairs, with 59 summaries per strategy for each agent. The dominant instruction prioritized the most likely reading and allowed multiple aspects. The simultaneous instruction explicitly sought compatible meanings that could hold together. Each summary had a 35-word limit. Mean lengths were 23.6 and 24.2 words respectively.
-3. **Reference.** An AI-generated reference, prepared separately and reviewed before scoring, listed one to five units per pair. A unit could be a communicative act, intention, correction or substantive requirement. The count includes compound requests as well as pragmatic meaning. It measures content expressed in a summary.
-4. **Matching.** Three AI judges saw both summaries in shuffled order with the strategy labels withheld. A reference unit earned one point if at least two judges recognized it. All three agreed on 518 of 528 unit-level decisions. An omitted unit earned zero.
-5. **Unsupported claims.** The initial joint evaluation flagged no unsupported attributions. A subsequent, stricter audit asked three other AI judges to inspect each summary separately against the source, without the reference or the alternative summary. Two judges had to flag the same unsupported claim for a deduction. A plausible guess presented as certain could incur a penalty. The two stages occasionally disagreed about whether a speaker's emotional state was sufficiently supported. We retained both judgments, so a match and a deduction can offset each other.
-6. **Uncertainty.** We resampled paired score differences 50,000 times with replacement, using the 2.5th and 97.5th percentiles. This describes variation across the selected pairs. It does not capture dependence within a conversation, repeated generations or changes in judges.
+A unit can also be a correction or a requirement in a compound request. Of the 99 additional matches, 81 came from the 449 pairs with at least three units. That pattern motivates a separate test of pragmatic meaning versus checklist coverage.
 
-### How much does the penalty matter?
+## How stable was the difference?
 
-The score for a reply is the number of matched units minus the penalty multiplied by the number of unsupported claims.
+![Mean net score differences and 95% block bootstrap intervals for the full sample, new pairs, and sensitivity subsets](expanded/effects.svg)
 
-| Penalty per claim | Dominant | Simultaneous | Difference |
-|---:|---:|---:|---:|
-| 0 | 250 | 255 | +5 |
-| 1 | 242 | 245 | +3 |
-| 2 | 234 | 235 | +1 |
+| Overlapping analyses | Pairs | Net difference per pair | 95% block interval |
+|---|---:|---:|---:|
+| Full retained sample | 1,002 | +0.123 | +0.092 to +0.154 |
+| Added pairs only | 884 | +0.132 | +0.101 to +0.164 |
+| Added pairs without a detected link to the pilot | 659 | +0.121 | +0.087 to +0.157 |
+| At most one per new block, without repeated turns | 223 | +0.117 | +0.058 to +0.179 |
+| Original pairs, rerun | 118 | +0.051 | −0.042 to +0.144 |
 
-## Reproduce the scores
+These subsets overlap. Of the 884 additions, 225 share a detected block with at least one original pair. The 223-pair subset retained a positive difference under a second, block-level sign-flip analysis (two-sided **p = 0.000235**). Neither test was preregistered. Both depend on assumptions described in the [statistical methods](expanded/README.md#statistical-tests).
 
-- [scores.csv](scores.csv) contains five integer counts for each pair. Rows are sorted by counts. Repeated rows represent distinct pairs with identical scores.
-- [analyze.py](analyze.py) computes the tables and paired interval. Run `python analyze.py` with Python and NumPy installed. The sorted row order can change individual bootstrap draws.
-- [explorer.html](explorer.html) is a self-contained score explorer. Download the file and open it locally to vary the penalty or select a subgroup. No network access is required.
+### What changed since the pilot?
 
-The release omits chat text, generated summaries, identifiers and timestamps. It permits checking the arithmetic. Independent verification of labels or regeneration of the private texts would require additional data and consent.
+The [original run](PILOT.md) found a small, inconclusive advantage of +0.025 points per pair. In the new run, the same 118 pairs again had an interval spanning zero. The larger result includes 884 new pairs, new summaries and new ratings. The rerun also specified a shorter target length under the same 35-word cap and separated the reference-matching task from access to the original messages. The change in the estimate cannot be attributed to sample size alone.
 
-## What would make a stronger test?
+## Reproduce the results
 
-The reference and scores came from AI, with no independent human validation. The agents may share biases. Only one summary per condition per pair was scored. A stronger evaluation would use independent speakers, new conversations, repeated generations, native-speaker ratings and a rule for handling uncertain implications specified before scoring. Raters could record separately what the speaker confirmed, what the wording supports, and what remains merely possible.
+The [expanded release](expanded/) contains numerical ratings, code, checks and the chart. The [original data](scores.csv), [pilot script](analyze.py) and [pilot explorer](explorer.html) remain available. No original dialogue, generated summaries, private identifiers or timestamps are included. The public files let readers check the arithmetic. Assessing the semantic labels independently would require a separate, consented study.
+
+A useful next test would ask independent Brazilian Portuguese speakers to label which meanings they intended, which a reader could reasonably infer and which would require a follow-up question.
 
 ## Resumo em português
 
-A hipótese de Daniel Wanderley Pragana é que uma mesma fala pode cumprir várias funções ao mesmo tempo. Em 118 pares de mensagens, a leitura simultânea identificou 255 de 264 unidades de sentido, e a dominante identificou 250. Houve 10 atribuições sem apoio na simultânea e 8 na dominante. Descontando um ponto por atribuição, os saldos foram 245 e 242.
+A amostra passou de **118 para 1.002 pares**, com 884 novos. A leitura simultânea recuperou 90,7% das 2.594 unidades de sentido, e a dominante, 86,9%. Houve 79 atribuições sem apoio na simultânea e 103 na dominante. A diferença líquida média foi de **+0,123 ponto por par**, com intervalo de 95% por blocos de +0,092 a +0,154 e **p < 0,001** no teste exploratório de randomização.
 
-A diferença foi pequena. A leitura simultânea venceu em 10 pares, a dominante em 7 e houve 101 empates. A referência e a avaliação foram feitas por IA, sem validação humana independente. Os dados públicos permitem conferir as contas e preservam o conteúdo das conversas.
+Os trechos vieram de um único autor. As referências e as avaliações foram produzidas por IA. O resultado apoia a hipótese nesta amostra, com validação humana independente ainda pendente. [Método, limitações e dicionário de dados](expanded/METODO.md).

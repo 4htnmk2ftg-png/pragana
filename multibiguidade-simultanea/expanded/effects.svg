@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="850" viewBox="0 0 928 850" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Paired difference in mean net score</title>
+<desc id="desc">Simultaneous minus dominant, in points per pair. Intervals are 95% block bootstrap confidence intervals. All pairs, 1,002 pairs, +0.123 (0.092 to 0.154). New pairs, 884 pairs, +0.132 (0.101 to 0.164). New blocks only, 659 pairs, +0.121 (0.087 to 0.157). One per new block, 223 pairs, +0.117 (0.058 to 0.179). Originals (rerun), 118 pairs, +0.051 (-0.042 to 0.144). Groups overlap. New blocks contain no original pairs.</desc>
+<rect width="928" height="850" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="59" fill="#14262d" font-size="42" font-weight="700" text-anchor="start">Paired difference in mean net score</text>
+<text x="32" y="105" fill="#415560" font-size="31" font-weight="400" text-anchor="start">Simultaneous minus dominant, in points per pair</text>
+<circle cx="44.000" cy="153" r="10" fill="#086d69"/>
+<text x="70" y="162" fill="#14262d" font-size="27" font-weight="400" text-anchor="start">Estimate</text>
+<line x1="234.000" y1="153" x2="290.000" y2="153" stroke="#086d69" stroke-width="5"/>
+<line x1="234.000" y1="143" x2="234.000" y2="163" stroke="#086d69" stroke-width="4"/>
+<line x1="290.000" y1="143" x2="290.000" y2="163" stroke="#086d69" stroke-width="4"/>
+<text x="310" y="162" fill="#14262d" font-size="27" font-weight="400" text-anchor="start">95% block bootstrap confidence interval</text>
+<line x1="32.000" y1="191" x2="896.000" y2="191" stroke="#cbd7db" stroke-width="2"/>
+<line x1="502.000" y1="210" x2="502.000" y2="708" stroke="#dae4e6" stroke-width="2"/>
+<text x="502.0" y="745" fill="#415560" font-size="25" font-weight="400" text-anchor="middle">−0.05</text>
+<line x1="574.800" y1="210" x2="574.800" y2="708" stroke="#637880" stroke-width="3"/>
+<text x="574.8" y="745" fill="#14262d" font-size="25" font-weight="700" text-anchor="middle">0</text>
+<line x1="647.600" y1="210" x2="647.600" y2="708" stroke="#dae4e6" stroke-width="2"/>
+<text x="647.6" y="745" fill="#415560" font-size="25" font-weight="400" text-anchor="middle">0.05</text>
+<line x1="720.400" y1="210" x2="720.400" y2="708" stroke="#dae4e6" stroke-width="2"/>
+<text x="720.4" y="745" fill="#415560" font-size="25" font-weight="400" text-anchor="middle">0.10</text>
+<line x1="793.200" y1="210" x2="793.200" y2="708" stroke="#dae4e6" stroke-width="2"/>
+<text x="793.2" y="745" fill="#415560" font-size="25" font-weight="400" text-anchor="middle">0.15</text>
+<line x1="866.000" y1="210" x2="866.000" y2="708" stroke="#dae4e6" stroke-width="2"/>
+<text x="866.0" y="745" fill="#415560" font-size="25" font-weight="400" text-anchor="middle">0.20</text>
+<text x="32" y="248" fill="#14262d" font-size="29" font-weight="700" text-anchor="start">All pairs</text>
+<text x="462" y="248" fill="#415560" font-size="27" font-weight="400" text-anchor="end">n = 1,002</text>
+<text x="32" y="287" fill="#086d69" font-size="31" font-weight="700" text-anchor="start">+0.123</text>
+<text x="172" y="287" fill="#415560" font-size="29" font-weight="400" text-anchor="start">[0.092, 0.154]</text>
+<line x1="709.106" y1="254" x2="798.692" y2="254" stroke="#086d69" stroke-width="5"/>
+<line x1="709.106" y1="244" x2="709.106" y2="264" stroke="#086d69" stroke-width="4"/>
+<line x1="798.692" y1="244" x2="798.692" y2="264" stroke="#086d69" stroke-width="4"/>
+<circle cx="753.531" cy="254" r="10" fill="#086d69"/>
+<text x="32" y="350" fill="#14262d" font-size="29" font-weight="700" text-anchor="start">New pairs</text>
+<text x="462" y="350" fill="#415560" font-size="27" font-weight="400" text-anchor="end">n = 884</text>
+<text x="32" y="389" fill="#086d69" font-size="31" font-weight="700" text-anchor="start">+0.132</text>
+<text x="172" y="389" fill="#415560" font-size="29" font-weight="400" text-anchor="start">[0.101, 0.164]</text>
+<line x1="721.663" y1="356" x2="813.689" y2="356" stroke="#086d69" stroke-width="5"/>
+<line x1="721.663" y1="346" x2="721.663" y2="366" stroke="#086d69" stroke-width="4"/>
+<line x1="813.689" y1="346" x2="813.689" y2="366" stroke="#086d69" stroke-width="4"/>
+<circle cx="767.506" cy="356" r="10" fill="#086d69"/>
+<text x="32" y="452" fill="#14262d" font-size="29" font-weight="700" text-anchor="start">New blocks only</text>
+<text x="462" y="452" fill="#415560" font-size="27" font-weight="400" text-anchor="end">n = 659</text>
+<text x="32" y="491" fill="#086d69" font-size="31" font-weight="700" text-anchor="start">+0.121</text>
+<text x="172" y="491" fill="#415560" font-size="29" font-weight="400" text-anchor="start">[0.087, 0.157]</text>
+<line x1="701.017" y1="458" x2="802.696" y2="458" stroke="#086d69" stroke-width="5"/>
+<line x1="701.017" y1="448" x2="701.017" y2="468" stroke="#086d69" stroke-width="4"/>
+<line x1="802.696" y1="448" x2="802.696" y2="468" stroke="#086d69" stroke-width="4"/>
+<circle cx="751.553" cy="458" r="10" fill="#086d69"/>
+<text x="32" y="554" fill="#14262d" font-size="29" font-weight="700" text-anchor="start">One per new block</text>
+<text x="462" y="554" fill="#415560" font-size="27" font-weight="400" text-anchor="end">n = 223</text>
+<text x="32" y="593" fill="#086d69" font-size="31" font-weight="700" text-anchor="start">+0.117</text>
+<text x="172" y="593" fill="#415560" font-size="29" font-weight="400" text-anchor="start">[0.058, 0.179]</text>
+<line x1="659.679" y1="560" x2="835.966" y2="560" stroke="#086d69" stroke-width="5"/>
+<line x1="659.679" y1="550" x2="659.679" y2="570" stroke="#086d69" stroke-width="4"/>
+<line x1="835.966" y1="550" x2="835.966" y2="570" stroke="#086d69" stroke-width="4"/>
+<circle cx="744.558" cy="560" r="10" fill="#086d69"/>
+<text x="32" y="656" fill="#14262d" font-size="29" font-weight="700" text-anchor="start">Originals (rerun)</text>
+<text x="462" y="656" fill="#415560" font-size="27" font-weight="400" text-anchor="end">n = 118</text>
+<text x="32" y="695" fill="#086d69" font-size="31" font-weight="700" text-anchor="start">+0.051</text>
+<text x="172" y="695" fill="#415560" font-size="29" font-weight="400" text-anchor="start">[−0.042, 0.144]</text>
+<line x1="513.105" y1="662" x2="784.563" y2="662" stroke="#086d69" stroke-width="5"/>
+<line x1="513.105" y1="652" x2="513.105" y2="672" stroke="#086d69" stroke-width="4"/>
+<line x1="784.563" y1="652" x2="784.563" y2="672" stroke="#086d69" stroke-width="4"/>
+<circle cx="648.834" cy="662" r="10" fill="#086d69"/>
+<line x1="32.000" y1="773" x2="896.000" y2="773" stroke="#cbd7db" stroke-width="2"/>
+<text x="32" y="818" fill="#415560" font-size="27" font-weight="400" text-anchor="start">Groups overlap. New blocks contain no original pairs.</text>
+</g>
+</svg>
