@@ -1,0 +1,8 @@
+name = "mosaic-tv"
+main = "worker.mjs"
+compatibility_date = "2026-12-31"
+
+# Configure your R2 bucket before deploying.
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "mosaic-tv"
