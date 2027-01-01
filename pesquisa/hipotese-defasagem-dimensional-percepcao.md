@@ -140,3 +140,10 @@ O artigo de 2025 *Functional specialisation of multisensory temporal integration
 Esses achados fornecem apoio independente à existência de codificação populacional de atrasos audiovisuais e mostram a relevância das não linearidades, mas precedem esta hipótese e não demonstram um relógio interno 2D/3D, causalidade para consciência, nem vantagem acústica em 120°/240°. A soma linear simples não basta para esse experimento. A originalidade de qualquer extensão deve ser julgada em relação a essa literatura.
 
 **Conclusão:** validade empírica parcial de premissas gerais, com contraexemplo para o modelo de deslocamento universal. A hipótese central de Pragana requer registros simultâneos em condições de disparidade/projeção manipuladas e testes comportamentais pré-registrados; o presente estudo exploratório não a valida integralmente.
+
+
+## Adendo 1.4 — Origem dedutiva e sequência da investigação (01/01/2027)
+
+Segundo relato do proponente Daniel Wanderley Pragana, a hipótese surgiu de um experimento mental próprio, antes de ele conhecer os estudos empíricos aqui discutidos. Sua dedução inicial relacionou o processamento simultâneo de informações projetivas e tridimensionais, a defasagem entre elas, a quantidade de neurônios recrutados e suas possíveis consequências para a percepção temporal, a localização espacial e os reflexos. Posteriormente acrescentou a complementaridade audiovisual e a sobreposição de impulsos.
+
+O primeiro registro público desta formulação consta no commit de 01/01/2027 d2ea1a97eb7657d7b14b507595e378024ea98319. A investigação subsequente utilizou literatura científica já existente, formalização matemática, simulação e análise exploratória de métricas neuronais reais. A sequência distingue a origem intelectual relatada pelo proponente da avaliação posterior de suas premissas; as referências anteriores continuam devidamente atribuídas aos seus autores. A formulação independente é um relato de autoria e não prova prioridade científica, inexistência de trabalhos anteriores, confirmação causal ou validação integral. A redação e a investigação técnica foram auxiliadas por IA.
