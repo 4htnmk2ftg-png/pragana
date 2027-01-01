@@ -113,3 +113,30 @@ Referências de contexto:
 - Detecção audiovisual e assincronia: https://pmc.ncbi.nlm.nih.gov/articles/PMC6688765/
 
 A análise estabelece coerência sob premissas explícitas e predições refutáveis; não comprova um ótimo acústico anatômico, causalidade neural ou ineditismo.
+
+
+## Adendo 1.3 — Análise exploratória de registros reais e confronto com estudos prévios (01/01/2027)
+
+### Dados de eletrofisiologia
+
+Analisamos diretamente duas tabelas públicas derivadas das gravações Neuropixels de camundongos do Allen Institute: `data/time_to_first_spike.csv` (SHA do blob ee5f5b58e424c52fd4aff2335300a70e6e3dcd58) e `data/layer_info.csv` (SHA 33774b4dca1bcd50e06279f46f25726d6cff5ccc), do repositório https://github.com/AllenInstitute/neuropixels_platform_paper. Referência: Siegle et al., Nature (2021), https://doi.org/10.1038/s41586-020-03171-x. As latências são métricas por unidade derivadas de spikes, não rastros simultâneos nem contagem de células despolarizadas. O método publicado calcula a mediana da latência de primeiro spike por unidade em tentativas. O arquivo recuperado tem valores de 30 a 200 ms. Foram unidos IDs únicos e excluídos valores ausentes; não foram aplicados filtros de área, qualidade de spike, responsividade ou sessão do artigo.
+
+- 99.180 unidades tabuladas, 84.387 com latência disponível, 14.793 ausentes; nenhuma duplicata ou ID sem correspondência.
+- Todas as latências disponíveis: mediana 89 ms, quartis 68–112 ms.
+- Camadas 2–4: 15.515/19.028 unidades com latência; média 96,58 ms, mediana 90 ms, quartis 64–122 ms.
+- Camadas 5–6: 16.332/18.690; média 89,95 ms, mediana 83 ms, quartis 64–110 ms.
+- Diferença profunda−superficial na mediana = −7 ms, porém no percentil 10 = +1,6 ms, no percentil 25 = 0, no percentil 75 = −12 ms e no percentil 90 = −16 ms.
+- Aos 50 ms, frações cumulativas superficial/profunda = 10,00%/8,18%; aos 100 ms = 59,30%/67,65%. As curvas se cruzam. A maior vantagem superficial no grid de 1 ms (30–200 ms) foi 2,03 pontos percentuais aos 52 ms, e a maior vantagem profunda 8,42 pp aos 99 ms.
+- Um ajuste descritivo de deslocamento único (CDF profunda aproximada pela superficial deslocada, mínimos quadrados no grid 30–200 ms; deltas inteiros de −30 a +30 ms) escolheu −5 ms, mas deixou desvio residual (MSE 0,001491 contra 0,002678 sem deslocamento). O deslocamento puro não descreve exatamente as duas curvas.
+
+O cruzamento é um contraexemplo empírico à aplicação indiscriminada de um modelo de populações com formas idênticas e uma única defasagem. A agregação sem controles não replica o resultado publicado de Siegle et al. (camadas superficiais cerca de 2,59 ms mais precoces na análise selecionada dos autores); não sabemos se a discrepância é causada por seleção, área, animais ou outros fatores. Não se calculam p-valores tratando unidades correlacionadas como réplicas independentes. Valores ausentes e diferenças de denominador podem afetar comparações. Não há identificação de populações específicas de processamento 2D/3D; não se inferem reflexos ou consciência.
+
+Código reproduzível: https://github.com/4htnmk2ftg-png/pragana/blob/ba11230496a400067ee7b089687c139972d3d649/pesquisa/dplh-real-latency-analysis.js
+
+### Evidência externa diretamente relevante (não reanalisada)
+
+O artigo de 2025 *Functional specialisation of multisensory temporal integration in the mouse superior colliculus*, Nature Communications 16:9615, https://doi.org/10.1038/s41467-025-64600-x, relata medições neuronais: medianas de latência visual 69 ms e auditiva 21 ms (diferença 48 ms); atraso preferido medido 54±30 ms versus 41±32 ms previsto por soma linear, e decodificação de estímulos em classificador de 200 neurônios selecionados de 86±4% com respostas reais versus 6±2% com respostas sintetizadas por soma linear (Fig. 5A). Trata-se de resultados dos autores, não de cálculos próprios sobre seus spikes. O conjunto pré-processado está em https://doi.org/10.25418/crick.28685360.v1; não foi baixado ou reanalisado neste adendo.
+
+Esses achados fornecem apoio independente à existência de codificação populacional de atrasos audiovisuais e mostram a relevância das não linearidades, mas precedem esta hipótese e não demonstram um relógio interno 2D/3D, causalidade para consciência, nem vantagem acústica em 120°/240°. A soma linear simples não basta para esse experimento. A originalidade de qualquer extensão deve ser julgada em relação a essa literatura.
+
+**Conclusão:** validade empírica parcial de premissas gerais, com contraexemplo para o modelo de deslocamento universal. A hipótese central de Pragana requer registros simultâneos em condições de disparidade/projeção manipuladas e testes comportamentais pré-registrados; o presente estudo exploratório não a valida integralmente.
