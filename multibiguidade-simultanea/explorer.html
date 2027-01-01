@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multibiguidade simultânea · Score explorer</title>
+<style>
+*{box-sizing:border-box}body{max-width:800px;margin:auto;padding:28px 5vw 52px;font:16px/1.5 Arial,sans-serif;color:#111;background:#fff;font-variant-numeric:tabular-nums}
+header{border-bottom:2px solid;padding:0 0 12px}h1{font-size:clamp(24px,4vw,37px);letter-spacing:-.04em;margin:8px 0}h2{font-size:19px;margin:24px 0 9px}p{margin:6px 0 12px}small,footer{font-size:14px}
+form,.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:21px 0 12px}
+label{font-size:14px;font-weight:bold}select{font:16px Arial;width:100%;min-height:44px;border:1px solid #555;border-radius:6px;background:white;color:#111;margin-top:6px;padding:6px}
+.grid>div{padding:12px 0;border-top:1px solid}.big{display:block;font-size:34px;letter-spacing:-1px}#gap{font-weight:700}
+table{border-collapse:collapse;width:100%}th,td{text-align:right;padding:8px 0 8px 5px;border-bottom:1px solid #ccc}th:first-child,td:first-child{text-align:left;padding-left:0}footer{margin-top:28px;padding-top:14px;border-top:2px solid}summary{cursor:pointer;font-weight:bold}details{padding:20px 0 0} @media(max-width:520px){form{grid-template-columns:1fr}td,th{font-size:14px}body{padding-top:16px}}
+</style>
+<header><small>Daniel Wanderley Pragana · 1 January 2027</small>
+<h1>Multibiguidade simultânea</h1>
+<p>How much of the gain in matched meanings remains after charging for unsupported claims?</p></header>
+<form><label>Reference units per pair<select id="group"><option value="0">All pairs</option><option value="-1">Two or more</option><option value="1">One</option><option value="2">Two</option><option value="3">Three</option><option value="4">Four</option><option value="5">Five</option></select></label>
+<label>Penalty per unsupported claim<select id="cost"><option value="0">No penalty</option><option value="1" selected>1 point</option><option value="2">2 points</option><option value="2.5">2.5 points</option><option value="3">3 points</option></select></label></form>
+<main aria-live="polite"><p id="sample"></p><div class="grid"><div>Dominant reading<b class="big" id="d"></b>net points</div><div>Simultaneous reading<b class="big" id="s"></b>net points</div></div><p id="gap"></p><p id="wins"></p>
+<h2>What each response captured</h2>
+<table><thead><tr><th>Measure</th><th>Dominant</th><th>Simultaneous</th></tr></thead><tbody id="results"></tbody></table>
+<h2>Distribution of matches</h2>
+<table><thead><tr><th>Matched units</th><th>Dominant</th><th>Simultaneous</th></tr></thead><tbody id="counts"></tbody></table></main>
+<noscript>Enable JavaScript to explore the groups. At one point per unsupported claim, the full sample scores are 242 for the dominant reading and 245 for the simultaneous reading.</noscript>
+<details><summary>How to read these scores</summary><p>Each matched reference unit earns one point. Each unsupported claim costs the selected penalty. A complete response includes every reference unit and no unsupported claims. The distribution counts responses before penalties.</p>
+<p>Both strategies could express multiple intentions, requirements and conversational functions. Only the simultaneous prompt explicitly asked for compatible meanings. Three AI judges scored matches. Three others audited unsupported claims in a separate, stricter review. Each decision required two votes.</p></details>
+<footer>Exploratory study of Brazilian Portuguese dialogue. AI-generated references and judgments, without independent human validation. The default paired difference was +0.025 points per pair, with a descriptive 95% interval from −0.042 to +0.093. This interval applies only to all 118 pairs at a one-point penalty.</footer>
+<script>
+const data=[[1,1,0,1,0],[1,1,0,1,0],[1,1,0,1,0],[1,1,0,1,0],[1,1,0,1,0],[1,1,0,1,0],[1,1,0,1,0],[1,1,0,1,0],[1,1,0,1,0],[1,1,0,1,0],[1,1,0,1,0],[1,1,0,1,1],[1,1,0,1,1],[2,1,0,1,0],[2,1,0,1,0],[2,1,0,1,0],[2,1,0,1,0],[2,1,0,2,0],[2,1,0,2,0],[2,1,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,0],[2,2,0,2,1],[2,2,0,2,1],[2,2,0,2,1],[2,2,1,2,0],[2,2,1,2,0],[2,2,1,2,1],[3,2,0,2,0],[3,2,0,3,0],[3,2,0,3,0],[3,2,0,3,0],[3,3,0,2,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,0,3,0],[3,3,1,2,0],[3,3,2,3,1],[4,3,0,4,1],[4,3,1,4,1],[4,4,0,4,0],[5,4,1,3,1],[5,5,0,5,0],[5,5,0,5,0]];
+const el=id=>document.getElementById(id);
+const sum=a=>a.reduce((x,y)=>x+y,0);
+const row=(name,a,b)=>'<tr><td>'+name+'</td><td>'+a+'</td><td>'+b+'</td></tr>';
+function refresh(){
+ const group=+el('group').value, cost=+el('cost').value;
+ const rows=data.filter(r=>group===0||(group===-1?r[0]>=2:r[0]===group)),n=rows.length;
+ const units=sum(rows.map(r=>r[0]));
+ const calc=i=>{
+  const hits=rows.map(r=>r[i]), extras=rows.map(r=>r[i+1]);
+  return {h:sum(hits),e:sum(extras),score:sum(hits)-cost*sum(extras),
+   full:rows.filter(r=>r[i]===r[0]&&!r[i+1]).length,
+   dist:Array.from({length:6},(_,j)=>hits.filter(v=>v===j).length)};
+ };
+ const d=calc(1),s=calc(3),diff=s.score-d.score;
+ const diffs=rows.map(r=>r[3]-r[1]-cost*(r[4]-r[2]));
+ el('sample').textContent=n+' pairs · '+units+' reference units';
+ el('d').textContent=d.score;el('s').textContent=s.score;
+ el('gap').textContent='Simultaneous minus dominant: '+(diff>0?'+':'')+diff+(Math.abs(diff)===1?' point (':' points (')+(diff/n).toFixed(3)+' per pair).';
+ el('wins').textContent=diffs.filter(x=>x<0).length+' dominant wins · '+diffs.filter(x=>x===0).length+' ties · '+diffs.filter(x=>x>0).length+' simultaneous wins';
+ el('results').innerHTML=row('Matched',d.h,s.h)+row('Missed',units-d.h,units-s.h)+row('Unsupported',d.e,s.e)+row('Mean matched',(d.h/n).toFixed(2),(s.h/n).toFixed(2))+row('Complete',d.full,s.full);
+ el('counts').innerHTML=d.dist.map((v,i)=>row(i,v,s.dist[i])).join('');
+}
+el('group').addEventListener('change',refresh);el('cost').addEventListener('change',refresh);refresh();
+</script></html>
