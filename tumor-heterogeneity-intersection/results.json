@@ -1,0 +1,536 @@
+{
+  "dataset": "GSE72056 processed matrix",
+  "total_cells": 4645,
+  "patients": 19,
+  "malignant_cells": 1257,
+  "normal_cells": 3256,
+  "unresolved": 132,
+  "unique_gene_rows": 23682,
+  "tissue_types": 51,
+  "normal_cell_types": 155,
+  "atlas_overlap_tissue": 17590,
+  "atlas_overlap_both": 17590,
+  "eligible_patients": 8,
+  "eligible_malignant_cells": 1169,
+  "total_clusters": 22,
+  "normal_tme_group_sizes": [
+    416,
+    2040,
+    512,
+    119,
+    62,
+    56,
+    51
+  ],
+  "patient_results": [
+    {
+      "patient": "59",
+      "cells": 54,
+      "groups": [
+        17,
+        37
+      ],
+      "counts": {
+        "1": {
+          "intersection": 163,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.95": {
+          "intersection": 172,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.9": {
+          "intersection": 258,
+          "local_normal": 1,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.8": {
+          "intersection": 459,
+          "local_normal": 2,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.7": {
+          "intersection": 704,
+          "local_normal": 3,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.5": {
+          "intersection": 1318,
+          "local_normal": 4,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        }
+      },
+      "internal_holdout": {
+        "train": 0,
+        "replicated": 0
+      }
+    },
+    {
+      "patient": "71",
+      "cells": 54,
+      "groups": [
+        14,
+        25,
+        15
+      ],
+      "counts": {
+        "1": {
+          "intersection": 224,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.95": {
+          "intersection": 272,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.9": {
+          "intersection": 440,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.8": {
+          "intersection": 880,
+          "local_normal": 3,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.7": {
+          "intersection": 1258,
+          "local_normal": 4,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.5": {
+          "intersection": 2665,
+          "local_normal": 6,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        }
+      },
+      "internal_holdout": {
+        "train": 0,
+        "replicated": 0
+      }
+    },
+    {
+      "patient": "78",
+      "cells": 120,
+      "groups": [
+        40,
+        53,
+        27
+      ],
+      "counts": {
+        "1": {
+          "intersection": 151,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.95": {
+          "intersection": 351,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.9": {
+          "intersection": 557,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.8": {
+          "intersection": 1248,
+          "local_normal": 3,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.7": {
+          "intersection": 2143,
+          "local_normal": 6,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.5": {
+          "intersection": 4037,
+          "local_normal": 19,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        }
+      },
+      "internal_holdout": {
+        "train": 0,
+        "replicated": 0
+      }
+    },
+    {
+      "patient": "79",
+      "cells": 468,
+      "groups": [
+        164,
+        145,
+        159
+      ],
+      "counts": {
+        "1": {
+          "intersection": 37,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.95": {
+          "intersection": 179,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.9": {
+          "intersection": 302,
+          "local_normal": 1,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.8": {
+          "intersection": 616,
+          "local_normal": 6,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.7": {
+          "intersection": 1016,
+          "local_normal": 6,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.5": {
+          "intersection": 2483,
+          "local_normal": 10,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        }
+      },
+      "internal_holdout": {
+        "train": 0,
+        "replicated": 0
+      }
+    },
+    {
+      "patient": "80",
+      "cells": 125,
+      "groups": [
+        35,
+        37,
+        53
+      ],
+      "counts": {
+        "1": {
+          "intersection": 215,
+          "local_normal": 1,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.95": {
+          "intersection": 442,
+          "local_normal": 1,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.9": {
+          "intersection": 918,
+          "local_normal": 2,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.8": {
+          "intersection": 1930,
+          "local_normal": 4,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.7": {
+          "intersection": 3060,
+          "local_normal": 11,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.5": {
+          "intersection": 5314,
+          "local_normal": 26,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        }
+      },
+      "internal_holdout": {
+        "train": 0,
+        "replicated": 0
+      }
+    },
+    {
+      "patient": "81",
+      "cells": 133,
+      "groups": [
+        29,
+        81,
+        23
+      ],
+      "counts": {
+        "1": {
+          "intersection": 100,
+          "local_normal": 1,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.95": {
+          "intersection": 167,
+          "local_normal": 1,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.9": {
+          "intersection": 232,
+          "local_normal": 1,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.8": {
+          "intersection": 525,
+          "local_normal": 7,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.7": {
+          "intersection": 1031,
+          "local_normal": 9,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.5": {
+          "intersection": 2732,
+          "local_normal": 16,
+          "tissue_atlas": 1,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        }
+      },
+      "internal_holdout": {
+        "train": 0,
+        "replicated": 0
+      }
+    },
+    {
+      "patient": "88",
+      "cells": 117,
+      "groups": [
+        19,
+        98
+      ],
+      "counts": {
+        "1": {
+          "intersection": 167,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.95": {
+          "intersection": 260,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.9": {
+          "intersection": 481,
+          "local_normal": 1,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.8": {
+          "intersection": 970,
+          "local_normal": 3,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.7": {
+          "intersection": 1631,
+          "local_normal": 3,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.5": {
+          "intersection": 3443,
+          "local_normal": 9,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        }
+      },
+      "internal_holdout": {
+        "train": 0,
+        "replicated": 0
+      }
+    },
+    {
+      "patient": "89",
+      "cells": 98,
+      "groups": [
+        50,
+        15,
+        33
+      ],
+      "counts": {
+        "1": {
+          "intersection": 251,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.95": {
+          "intersection": 311,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.9": {
+          "intersection": 636,
+          "local_normal": 0,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.8": {
+          "intersection": 1347,
+          "local_normal": 1,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.7": {
+          "intersection": 1893,
+          "local_normal": 4,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        },
+        "0.5": {
+          "intersection": 3819,
+          "local_normal": 5,
+          "tissue_atlas": 0,
+          "both_atlas": 0,
+          "zero_atlas": 0
+        }
+      },
+      "internal_holdout": {
+        "train": 0,
+        "replicated": 0
+      }
+    }
+  ],
+  "shared": [
+    {
+      "coverage": 1,
+      "intersection": 16,
+      "normal_tme": 0,
+      "atlas_tissue": 0,
+      "both_atlas": 0
+    },
+    {
+      "coverage": 0.95,
+      "intersection": 56,
+      "normal_tme": 0,
+      "atlas_tissue": 0,
+      "both_atlas": 0
+    },
+    {
+      "coverage": 0.9,
+      "intersection": 96,
+      "normal_tme": 0,
+      "atlas_tissue": 0,
+      "both_atlas": 0
+    },
+    {
+      "coverage": 0.8,
+      "intersection": 172,
+      "normal_tme": 0,
+      "atlas_tissue": 0,
+      "both_atlas": 0
+    },
+    {
+      "coverage": 0.7,
+      "intersection": 286,
+      "normal_tme": 0,
+      "atlas_tissue": 0,
+      "both_atlas": 0
+    },
+    {
+      "coverage": 0.5,
+      "intersection": 621,
+      "normal_tme": 0,
+      "atlas_tissue": 0,
+      "both_atlas": 0
+    }
+  ],
+  "metrics": [
+    {
+      "patient": "81",
+      "gene": "TERT",
+      "min_cluster_prevalence": 0.689655,
+      "all_tumor_prevalence": 0.894737,
+      "max_TME_normal_prevalence": 0.014423,
+      "max_HPA_tissue_nTPM": 0.2,
+      "max_HPA_cell_nCPM": 12.1
+    }
+  ]
+}
