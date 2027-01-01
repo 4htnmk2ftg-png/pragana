@@ -1,0 +1,616 @@
+{
+  "top_by_threshold": {
+    "1": [
+      {
+        "gene": "HSP90AB1",
+        "malignant_min": 1.0,
+        "normal_max": 0.9516129032258065,
+        "normal_pooled": 0.7991400491400491,
+        "delta": 0.048387096774193505,
+        "expression_delta": 0.22771883010864258,
+        "hpa_cell_max": 3012.6,
+        "hpa_tissue_max": 1321.6
+      },
+      {
+        "gene": "GAPDH",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9207616707616708,
+        "delta": 0.0,
+        "expression_delta": -0.5393228530883789,
+        "hpa_cell_max": 13960.0,
+        "hpa_tissue_max": 25843.3
+      },
+      {
+        "gene": "VIM",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.742014742014742,
+        "delta": 0.0,
+        "expression_delta": -1.181260585784912,
+        "hpa_cell_max": 6992.5,
+        "hpa_tissue_max": 5524.1
+      },
+      {
+        "gene": "RPL15",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9987714987714987,
+        "delta": 0.0,
+        "expression_delta": -1.2586264610290527,
+        "hpa_cell_max": 7278.2,
+        "hpa_tissue_max": 3864.7
+      },
+      {
+        "gene": "ACTG1",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9502457002457002,
+        "delta": 0.0,
+        "expression_delta": -1.3159985542297363,
+        "hpa_cell_max": 7353.4,
+        "hpa_tissue_max": 2380.7
+      },
+      {
+        "gene": "RPL41",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9996928746928747,
+        "delta": 0.0,
+        "expression_delta": -1.3608570098876953,
+        "hpa_cell_max": 10281.5,
+        "hpa_tissue_max": 10810.7
+      },
+      {
+        "gene": "TPT1",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9843366093366094,
+        "delta": 0.0,
+        "expression_delta": -1.388031005859375,
+        "hpa_cell_max": 14858.3,
+        "hpa_tissue_max": 21778.2
+      },
+      {
+        "gene": "RPLP1",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9972358722358723,
+        "delta": 0.0,
+        "expression_delta": -1.579543113708496,
+        "hpa_cell_max": 23044.1,
+        "hpa_tissue_max": 4535.9
+      },
+      {
+        "gene": "RPS18",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9886363636363636,
+        "delta": 0.0,
+        "expression_delta": -1.6122345924377441,
+        "hpa_cell_max": 23743.4,
+        "hpa_tissue_max": 7637.2
+      },
+      {
+        "gene": "RPS27A",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9886363636363636,
+        "delta": 0.0,
+        "expression_delta": -1.6321773529052734,
+        "hpa_cell_max": 10465.8,
+        "hpa_tissue_max": 3283.1
+      }
+    ],
+    "0.95": [
+      {
+        "gene": "HSP90AB1",
+        "malignant_min": 1.0,
+        "normal_max": 0.9516129032258065,
+        "normal_pooled": 0.7991400491400491,
+        "delta": 0.048387096774193505,
+        "expression_delta": 0.22771883010864258,
+        "hpa_cell_max": 3012.6,
+        "hpa_tissue_max": 1321.6
+      },
+      {
+        "gene": "EIF1",
+        "malignant_min": 0.9876543209876543,
+        "normal_max": 0.9831932773109243,
+        "normal_pooled": 0.9585380835380836,
+        "delta": 0.004461043676729948,
+        "expression_delta": -1.0869369506835938,
+        "hpa_cell_max": 6546.8,
+        "hpa_tissue_max": 1181.9
+      },
+      {
+        "gene": "GAPDH",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9207616707616708,
+        "delta": 0.0,
+        "expression_delta": -0.5393228530883789,
+        "hpa_cell_max": 13960.0,
+        "hpa_tissue_max": 25843.3
+      },
+      {
+        "gene": "VIM",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.742014742014742,
+        "delta": 0.0,
+        "expression_delta": -1.181260585784912,
+        "hpa_cell_max": 6992.5,
+        "hpa_tissue_max": 5524.1
+      },
+      {
+        "gene": "RPL15",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9987714987714987,
+        "delta": 0.0,
+        "expression_delta": -1.2586264610290527,
+        "hpa_cell_max": 7278.2,
+        "hpa_tissue_max": 3864.7
+      },
+      {
+        "gene": "ACTG1",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9502457002457002,
+        "delta": 0.0,
+        "expression_delta": -1.3159985542297363,
+        "hpa_cell_max": 7353.4,
+        "hpa_tissue_max": 2380.7
+      },
+      {
+        "gene": "RPL41",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9996928746928747,
+        "delta": 0.0,
+        "expression_delta": -1.3608570098876953,
+        "hpa_cell_max": 10281.5,
+        "hpa_tissue_max": 10810.7
+      },
+      {
+        "gene": "TPT1",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9843366093366094,
+        "delta": 0.0,
+        "expression_delta": -1.388031005859375,
+        "hpa_cell_max": 14858.3,
+        "hpa_tissue_max": 21778.2
+      },
+      {
+        "gene": "RPLP1",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9972358722358723,
+        "delta": 0.0,
+        "expression_delta": -1.579543113708496,
+        "hpa_cell_max": 23044.1,
+        "hpa_tissue_max": 4535.9
+      },
+      {
+        "gene": "RPS18",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9886363636363636,
+        "delta": 0.0,
+        "expression_delta": -1.6122345924377441,
+        "hpa_cell_max": 23743.4,
+        "hpa_tissue_max": 7637.2
+      }
+    ],
+    "0.9": [
+      {
+        "gene": "HSP90AB1",
+        "malignant_min": 1.0,
+        "normal_max": 0.9516129032258065,
+        "normal_pooled": 0.7991400491400491,
+        "delta": 0.048387096774193505,
+        "expression_delta": 0.22771883010864258,
+        "hpa_cell_max": 3012.6,
+        "hpa_tissue_max": 1321.6
+      },
+      {
+        "gene": "MIF",
+        "malignant_min": 0.9333333333333333,
+        "normal_max": 0.9193548387096774,
+        "normal_pooled": 0.7242014742014742,
+        "delta": 0.013978494623655968,
+        "expression_delta": 0.17616653442382812,
+        "hpa_cell_max": 908.2,
+        "hpa_tissue_max": 1198.5
+      },
+      {
+        "gene": "EIF1",
+        "malignant_min": 0.9876543209876543,
+        "normal_max": 0.9831932773109243,
+        "normal_pooled": 0.9585380835380836,
+        "delta": 0.004461043676729948,
+        "expression_delta": -1.0869369506835938,
+        "hpa_cell_max": 6546.8,
+        "hpa_tissue_max": 1181.9
+      },
+      {
+        "gene": "GAPDH",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9207616707616708,
+        "delta": 0.0,
+        "expression_delta": -0.5393228530883789,
+        "hpa_cell_max": 13960.0,
+        "hpa_tissue_max": 25843.3
+      },
+      {
+        "gene": "VIM",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.742014742014742,
+        "delta": 0.0,
+        "expression_delta": -1.181260585784912,
+        "hpa_cell_max": 6992.5,
+        "hpa_tissue_max": 5524.1
+      },
+      {
+        "gene": "RPL15",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9987714987714987,
+        "delta": 0.0,
+        "expression_delta": -1.2586264610290527,
+        "hpa_cell_max": 7278.2,
+        "hpa_tissue_max": 3864.7
+      },
+      {
+        "gene": "ACTG1",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9502457002457002,
+        "delta": 0.0,
+        "expression_delta": -1.3159985542297363,
+        "hpa_cell_max": 7353.4,
+        "hpa_tissue_max": 2380.7
+      },
+      {
+        "gene": "RPL41",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9996928746928747,
+        "delta": 0.0,
+        "expression_delta": -1.3608570098876953,
+        "hpa_cell_max": 10281.5,
+        "hpa_tissue_max": 10810.7
+      },
+      {
+        "gene": "TPT1",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9843366093366094,
+        "delta": 0.0,
+        "expression_delta": -1.388031005859375,
+        "hpa_cell_max": 14858.3,
+        "hpa_tissue_max": 21778.2
+      },
+      {
+        "gene": "RPLP1",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9972358722358723,
+        "delta": 0.0,
+        "expression_delta": -1.579543113708496,
+        "hpa_cell_max": 23044.1,
+        "hpa_tissue_max": 4535.9
+      }
+    ],
+    "0.8": [
+      {
+        "gene": "HSPD1",
+        "malignant_min": 0.8679245283018868,
+        "normal_max": 0.7096774193548387,
+        "normal_pooled": 0.5316339066339066,
+        "delta": 0.15824710894704808,
+        "expression_delta": 0.5700366497039795,
+        "hpa_cell_max": 1414.9,
+        "hpa_tissue_max": 696.8
+      },
+      {
+        "gene": "ATP1A1",
+        "malignant_min": 0.8518518518518519,
+        "normal_max": 0.7096774193548387,
+        "normal_pooled": 0.3891277641277641,
+        "delta": 0.14217443249701311,
+        "expression_delta": 0.61080002784729,
+        "hpa_cell_max": 1915.7,
+        "hpa_tissue_max": 1394.0
+      },
+      {
+        "gene": "EIF4A2",
+        "malignant_min": 0.8930817610062893,
+        "normal_max": 0.8392857142857143,
+        "normal_pooled": 0.7736486486486487,
+        "delta": 0.05379604672057503,
+        "expression_delta": 0.15995121002197266,
+        "hpa_cell_max": 864.8,
+        "hpa_tissue_max": 654.7
+      },
+      {
+        "gene": "HSP90AB1",
+        "malignant_min": 1.0,
+        "normal_max": 0.9516129032258065,
+        "normal_pooled": 0.7991400491400491,
+        "delta": 0.048387096774193505,
+        "expression_delta": 0.22771883010864258,
+        "hpa_cell_max": 3012.6,
+        "hpa_tissue_max": 1321.6
+      },
+      {
+        "gene": "SNHG16",
+        "malignant_min": 0.8490566037735849,
+        "normal_max": 0.8035714285714286,
+        "normal_pooled": 0.7312653562653563,
+        "delta": 0.045485175202156336,
+        "expression_delta": 0.5269300937652588,
+        "hpa_cell_max": null,
+        "hpa_tissue_max": null
+      },
+      {
+        "gene": "BSG",
+        "malignant_min": 0.8742138364779874,
+        "normal_max": 0.8387096774193549,
+        "normal_pooled": 0.4775798525798526,
+        "delta": 0.03550415905863258,
+        "expression_delta": -0.49056220054626465,
+        "hpa_cell_max": 1926.3,
+        "hpa_tissue_max": 1787.2
+      },
+      {
+        "gene": "TOMM7",
+        "malignant_min": 0.8888888888888888,
+        "normal_max": 0.8571428571428571,
+        "normal_pooled": 0.7168304668304668,
+        "delta": 0.031746031746031744,
+        "expression_delta": 0.5799562931060791,
+        "hpa_cell_max": 1420.2,
+        "hpa_tissue_max": 1630.0
+      },
+      {
+        "gene": "MIF",
+        "malignant_min": 0.9333333333333333,
+        "normal_max": 0.9193548387096774,
+        "normal_pooled": 0.7242014742014742,
+        "delta": 0.013978494623655968,
+        "expression_delta": 0.17616653442382812,
+        "hpa_cell_max": 908.2,
+        "hpa_tissue_max": 1198.5
+      },
+      {
+        "gene": "EIF1",
+        "malignant_min": 0.9876543209876543,
+        "normal_max": 0.9831932773109243,
+        "normal_pooled": 0.9585380835380836,
+        "delta": 0.004461043676729948,
+        "expression_delta": -1.0869369506835938,
+        "hpa_cell_max": 6546.8,
+        "hpa_tissue_max": 1181.9
+      },
+      {
+        "gene": "GAPDH",
+        "malignant_min": 1.0,
+        "normal_max": 1.0,
+        "normal_pooled": 0.9207616707616708,
+        "delta": 0.0,
+        "expression_delta": -0.5393228530883789,
+        "hpa_cell_max": 13960.0,
+        "hpa_tissue_max": 25843.3
+      }
+    ],
+    "0.7": [
+      {
+        "gene": "HSPD1",
+        "malignant_min": 0.8679245283018868,
+        "normal_max": 0.7096774193548387,
+        "normal_pooled": 0.5316339066339066,
+        "delta": 0.15824710894704808,
+        "expression_delta": 0.5700366497039795,
+        "hpa_cell_max": 1414.9,
+        "hpa_tissue_max": 696.8
+      },
+      {
+        "gene": "ATP1A1",
+        "malignant_min": 0.8518518518518519,
+        "normal_max": 0.7096774193548387,
+        "normal_pooled": 0.3891277641277641,
+        "delta": 0.14217443249701311,
+        "expression_delta": 0.61080002784729,
+        "hpa_cell_max": 1915.7,
+        "hpa_tissue_max": 1394.0
+      },
+      {
+        "gene": "MRPS21",
+        "malignant_min": 0.7058823529411765,
+        "normal_max": 0.6428571428571429,
+        "normal_pooled": 0.3664004914004914,
+        "delta": 0.06302521008403361,
+        "expression_delta": 0.5668239593505859,
+        "hpa_cell_max": 733.2,
+        "hpa_tissue_max": 145.2
+      },
+      {
+        "gene": "EIF4A2",
+        "malignant_min": 0.8930817610062893,
+        "normal_max": 0.8392857142857143,
+        "normal_pooled": 0.7736486486486487,
+        "delta": 0.05379604672057503,
+        "expression_delta": 0.15995121002197266,
+        "hpa_cell_max": 864.8,
+        "hpa_tissue_max": 654.7
+      },
+      {
+        "gene": "HSP90AB1",
+        "malignant_min": 1.0,
+        "normal_max": 0.9516129032258065,
+        "normal_pooled": 0.7991400491400491,
+        "delta": 0.048387096774193505,
+        "expression_delta": 0.22771883010864258,
+        "hpa_cell_max": 3012.6,
+        "hpa_tissue_max": 1321.6
+      },
+      {
+        "gene": "SNHG16",
+        "malignant_min": 0.8490566037735849,
+        "normal_max": 0.8035714285714286,
+        "normal_pooled": 0.7312653562653563,
+        "delta": 0.045485175202156336,
+        "expression_delta": 0.5269300937652588,
+        "hpa_cell_max": null,
+        "hpa_tissue_max": null
+      },
+      {
+        "gene": "SNRNP200",
+        "malignant_min": 0.7058823529411765,
+        "normal_max": 0.6638655462184874,
+        "normal_pooled": 0.6068796068796068,
+        "delta": 0.04201680672268915,
+        "expression_delta": -0.3083728551864624,
+        "hpa_cell_max": 136.1,
+        "hpa_tissue_max": 68.5
+      },
+      {
+        "gene": "NDUFS5",
+        "malignant_min": 0.7368421052631579,
+        "normal_max": 0.6964285714285714,
+        "normal_pooled": 0.4416461916461916,
+        "delta": 0.04041353383458646,
+        "expression_delta": 0.08536005020141602,
+        "hpa_cell_max": 1427.5,
+        "hpa_tissue_max": 1286.1
+      },
+      {
+        "gene": "BSG",
+        "malignant_min": 0.8742138364779874,
+        "normal_max": 0.8387096774193549,
+        "normal_pooled": 0.4775798525798526,
+        "delta": 0.03550415905863258,
+        "expression_delta": -0.49056220054626465,
+        "hpa_cell_max": 1926.3,
+        "hpa_tissue_max": 1787.2
+      },
+      {
+        "gene": "TOMM7",
+        "malignant_min": 0.8888888888888888,
+        "normal_max": 0.8571428571428571,
+        "normal_pooled": 0.7168304668304668,
+        "delta": 0.031746031746031744,
+        "expression_delta": 0.5799562931060791,
+        "hpa_cell_max": 1420.2,
+        "hpa_tissue_max": 1630.0
+      }
+    ],
+    "0.5": [
+      {
+        "gene": "PLP1",
+        "malignant_min": 0.6896551724137931,
+        "normal_max": 0.125,
+        "normal_pooled": 0.04391891891891892,
+        "delta": 0.5646551724137931,
+        "expression_delta": 2.270134687423706,
+        "hpa_cell_max": 5638.4,
+        "hpa_tissue_max": 10196.4
+      },
+      {
+        "gene": "HSPD1",
+        "malignant_min": 0.8679245283018868,
+        "normal_max": 0.7096774193548387,
+        "normal_pooled": 0.5316339066339066,
+        "delta": 0.15824710894704808,
+        "expression_delta": 0.5700366497039795,
+        "hpa_cell_max": 1414.9,
+        "hpa_tissue_max": 696.8
+      },
+      {
+        "gene": "ATP1A1",
+        "malignant_min": 0.8518518518518519,
+        "normal_max": 0.7096774193548387,
+        "normal_pooled": 0.3891277641277641,
+        "delta": 0.14217443249701311,
+        "expression_delta": 0.61080002784729,
+        "hpa_cell_max": 1915.7,
+        "hpa_tissue_max": 1394.0
+      },
+      {
+        "gene": "STIP1",
+        "malignant_min": 0.5925925925925926,
+        "normal_max": 0.5,
+        "normal_pooled": 0.3148034398034398,
+        "delta": 0.09259259259259256,
+        "expression_delta": 0.47828400135040283,
+        "hpa_cell_max": 271.0,
+        "hpa_tissue_max": 136.7
+      },
+      {
+        "gene": "PUF60",
+        "malignant_min": 0.660377358490566,
+        "normal_max": 0.5714285714285714,
+        "normal_pooled": 0.3633292383292383,
+        "delta": 0.0889487870619946,
+        "expression_delta": 0.4333770275115967,
+        "hpa_cell_max": 87.1,
+        "hpa_tissue_max": 119.3
+      },
+      {
+        "gene": "ZCCHC17",
+        "malignant_min": 0.5263157894736842,
+        "normal_max": 0.44642857142857145,
+        "normal_pooled": 0.21468058968058967,
+        "delta": 0.07988721804511273,
+        "expression_delta": 0.5177630186080933,
+        "hpa_cell_max": 351.9,
+        "hpa_tissue_max": 137.7
+      },
+      {
+        "gene": "MRPS21",
+        "malignant_min": 0.7058823529411765,
+        "normal_max": 0.6428571428571429,
+        "normal_pooled": 0.3664004914004914,
+        "delta": 0.06302521008403361,
+        "expression_delta": 0.5668239593505859,
+        "hpa_cell_max": 733.2,
+        "hpa_tissue_max": 145.2
+      },
+      {
+        "gene": "PLOD3",
+        "malignant_min": 0.6470588235294118,
+        "normal_max": 0.5892857142857143,
+        "normal_pooled": 0.12100737100737101,
+        "delta": 0.057773109243697496,
+        "expression_delta": 0.09665226936340332,
+        "hpa_cell_max": 118.2,
+        "hpa_tissue_max": 51.6
+      },
+      {
+        "gene": "EIF4A2",
+        "malignant_min": 0.8930817610062893,
+        "normal_max": 0.8392857142857143,
+        "normal_pooled": 0.7736486486486487,
+        "delta": 0.05379604672057503,
+        "expression_delta": 0.15995121002197266,
+        "hpa_cell_max": 864.8,
+        "hpa_tissue_max": 654.7
+      },
+      {
+        "gene": "HSP90AB1",
+        "malignant_min": 1.0,
+        "normal_max": 0.9516129032258065,
+        "normal_pooled": 0.7991400491400491,
+        "delta": 0.048387096774193505,
+        "expression_delta": 0.22771883010864258,
+        "hpa_cell_max": 3012.6,
+        "hpa_tissue_max": 1321.6
+      }
+    ]
+  }
+}
