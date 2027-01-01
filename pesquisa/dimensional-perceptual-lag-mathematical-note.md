@@ -104,3 +104,56 @@ Unlike C_i, A_i is not generally monotonic; the later population can become more
 Relevant context: https://doi.org/10.1152/jn.00698.2007 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4015334/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC1851689/ . These studies motivate measuring population activity and decoding; they do not establish the specific hypothesis.
 
 The originator's clarification concerns recruitment count; a single-neuron temporal-summation model is not the central claim. This addendum establishes conditional mathematical consistency only, not in vivo confirmation.
+
+
+## 8. Addendum — Audiovisual geometric complementarity and impulse overlap (2027-01-01)
+
+Originator Daniel Wanderley Pragana proposes that auricular geometry may favor the four- and eight-o'clock directions (120° and 240°) and that “quanto maior a sobreposicao de impulsos maior a probabilidade de percepcao” (greater overlap of impulses raises the probability of perception).
+
+### 8.1 Conditional geometric optimum
+
+Let W be the width of a frontal binocular-overlap sector centered at zero azimuth. The remaining horizontal arc is [W/2, 360°−W/2], of length L=360°−W. With two equal omnidirectional angular-distance cost functions on this complementary arc, choose two centers to minimize the maximum distance along the arc to the nearest center. Any maximum radius r covers at most 4r in total, so r≥L/4. Placing the two centers at the quarter points achieves the lower bound:
+
+    θ_R = 90° + W/4
+    θ_L = 270° − W/4
+    r*  = (360°−W)/4.
+
+For W=120° (approximate horizontal binocular overlap, not the entire visual field), θ_R=120°, θ_L=240°, and r*=60°. The three centers (0°, 120°, 240°) are equally spaced. For W=180–200° (approximate total horizontal field), the two complementary centers instead lie near 135–140° and 220–225°. Monocular vision can also provide depth cues. The model's metric, equal weighting and chosen binocular field are assumptions; the result does not prove evolutionary optimization or an acoustic gain maximum.
+
+### 8.2 Acoustic countercheck
+
+Under the Woodworth rigid spherical head model, with far-field source, antipodal ears, head radius a and sound speed c, the magnitude of interaural time difference (ITD) for θ in [0,π] is (a/c)(b+sin b), where b=min(θ,π−θ) in radians; the sign reverses on the opposite side. With illustrative a=87.5 mm and c=343 m/s:
+
+    θ = 60°, 120° : |ITD| ≈ 488 μs
+    θ = 90°       : |ITD| ≈ 656 μs
+    θ = 150°      : |ITD| ≈ 261 μs
+    θ = 180°      : |ITD| = 0.
+
+Thus the 120°/240° hypothesis does not follow from maximizing ITD and front-back ambiguity persists. Real pinna gain depends on frequency, azimuth, elevation and morphology. Test HRTF-based sound pressure gain and behavioral localization separately, with frequency weights and performance criteria preregistered; no HRTF measurements were performed for this note.
+
+### 8.3 Coincident impulses and threshold crossing
+
+For two excitatory effective neural impulse responses u₁(t)=A₁ exp(−t/τ) for t≥0 (zero otherwise), u₂(t)=A₂ exp(−(t−δ)/τ) for t≥δ (zero otherwise), with A₁,A₂,τ>0 and δ≥0, define normalized temporal overlap
+
+    O(δ) = integral[u₁(t)u₂(t)] dt / integral[u₁(t)u₂(t) at δ=0] dt
+         = exp(−δ/τ).
+
+The unnormalized integral is A₁A₂ τ exp(−δ/τ)/2. At the second onset the summed idealized voltage/evidence is S=A₂+A₁O. Suppose the comparator receives additive Gaussian noise with fixed standard deviation σ>0 and crosses threshold T at that instant. Then
+
+    P(detection at second onset) = Φ((A₂ + A₁O − T)/σ)
+    dP/dO = (A₁/σ) φ((A₂ + A₁O − T)/σ) > 0.
+
+This proves a monotone probability of threshold crossing with overlap under the stated excitatory, fixed-noise comparator assumptions. The model does not prove a universal increase in conscious perception, nor does it generalize to conflicting or inhibitory signals, saturation, stimulus-dependent noise or altered response criteria. The early-arrival population recruitment model and the overlap model are complementary rather than identical: earlier evidence may support earlier responses, whereas overlap may improve integrated evidence.
+
+### 8.4 Falsification plan
+
+Measure individualized horizontal binocular overlap and HRTFs. Randomize signed audiovisual cue offsets and azimuths (60°, 90°, 120°, 135°, 150° and mirror directions). Match sound level, cue salience, signal duration and spatial/semantic congruence; include unimodal controls and catch trials. Measure detection sensitivity d′, false alarms, localization error, response-time distributions and cue-related population activity. Test the predicted centers as a function of W rather than assuming a universal fixed angle. Independently measure recruitment and impulse time courses and test whether overlap predicts held-out detection sensitivity beyond cue reliability, marker structure and independent-channel redundancy. Compare coactivation models to the race-model inequality F_AV(t) ≤ min(1,F_A(t)+F_V(t)) under context invariance. Failure of the predicted directional advantage or overlap-dependent detection benefit with adequate power would weaken the corresponding proposition. Behavioral detection, conscious perception, and neural threshold crossing remain distinct outcomes.
+
+References:
+- Visual field dimensions: https://www.ncbi.nlm.nih.gov/books/NBK207559/
+- Approximate binocular overlap: https://api.pageplace.de/preview/DT0400.9781439865491_A38252973/preview-9781439865491_A38252973.pdf
+- Woodworth model: https://pmc.ncbi.nlm.nih.gov/articles/PMC3985894/
+- Directional outer-ear amplification: https://pubmed.ncbi.nlm.nih.gov/2054541/
+- Audiovisual detection at different intensities and delays: https://pmc.ncbi.nlm.nih.gov/articles/PMC6688765/
+
+Conditional mathematical analysis and experimentally refutable predictions; not empirical validation, proof of a directional acoustic optimum or an established novelty claim. Technical drafting assisted by AI; original conjectures attributed to Daniel Wanderley Pragana.
