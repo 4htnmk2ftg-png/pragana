@@ -1,0 +1,814 @@
+{
+  "genes": 23682,
+  "groups": 22,
+  "normal_groups": 7,
+  "atlas_full_cells": 16629,
+  "atlas_full_tissues": 17548,
+  "atlas_common": 16615,
+  "local": [
+    {
+      "malignant": 16,
+      "healthy": 5,
+      "shared": 3,
+      "malignant_minus_healthy": 13,
+      "healthy_minus_malignant": 2,
+      "jaccard": 0.16666666666666666,
+      "q": 1,
+      "malignant_minus_normal_union": 0,
+      "malignant_normal_max_le5pct": 0
+    },
+    {
+      "malignant": 56,
+      "healthy": 61,
+      "shared": 36,
+      "malignant_minus_healthy": 20,
+      "healthy_minus_malignant": 25,
+      "jaccard": 0.4444444444444444,
+      "q": 0.95,
+      "malignant_minus_normal_union": 0,
+      "malignant_normal_max_le5pct": 0
+    },
+    {
+      "malignant": 96,
+      "healthy": 125,
+      "shared": 79,
+      "malignant_minus_healthy": 17,
+      "healthy_minus_malignant": 46,
+      "jaccard": 0.5563380281690141,
+      "q": 0.9,
+      "malignant_minus_normal_union": 0,
+      "malignant_normal_max_le5pct": 0
+    },
+    {
+      "malignant": 172,
+      "healthy": 275,
+      "shared": 128,
+      "malignant_minus_healthy": 44,
+      "healthy_minus_malignant": 147,
+      "jaccard": 0.4012539184952978,
+      "q": 0.8,
+      "malignant_minus_normal_union": 0,
+      "malignant_normal_max_le5pct": 0
+    },
+    {
+      "malignant": 286,
+      "healthy": 554,
+      "shared": 187,
+      "malignant_minus_healthy": 99,
+      "healthy_minus_malignant": 367,
+      "jaccard": 0.28637059724349156,
+      "q": 0.7,
+      "malignant_minus_normal_union": 0,
+      "malignant_normal_max_le5pct": 0
+    },
+    {
+      "malignant": 621,
+      "healthy": 1598,
+      "shared": 393,
+      "malignant_minus_healthy": 228,
+      "healthy_minus_malignant": 1205,
+      "jaccard": 0.21522453450164294,
+      "q": 0.5,
+      "malignant_minus_normal_union": 0,
+      "malignant_normal_max_le5pct": 0
+    }
+  ],
+  "atlas": [
+    {
+      "q": 1,
+      "cell_types": {
+        "malignant": 14,
+        "healthy": 2002,
+        "shared": 8,
+        "malignant_minus_healthy": 6,
+        "healthy_minus_malignant": 1994,
+        "jaccard": 0.00398406374501992,
+        "q": 1,
+        "malignant_minus_healthy_union": 0
+      },
+      "tissues": {
+        "malignant": 14,
+        "healthy": 7865,
+        "shared": 14,
+        "malignant_minus_healthy": 0,
+        "healthy_minus_malignant": 7851,
+        "jaccard": 0.0017800381436745073,
+        "q": 1,
+        "malignant_minus_healthy_union": 0
+      },
+      "absent_in_both": 0,
+      "malignant_not_mappable": 2
+    },
+    {
+      "q": 0.95,
+      "cell_types": {
+        "malignant": 47,
+        "healthy": 7029,
+        "shared": 46,
+        "malignant_minus_healthy": 1,
+        "healthy_minus_malignant": 6983,
+        "jaccard": 0.006543385490753912,
+        "q": 0.95,
+        "malignant_minus_healthy_union": 0
+      },
+      "tissues": {
+        "malignant": 47,
+        "healthy": 9263,
+        "shared": 47,
+        "malignant_minus_healthy": 0,
+        "healthy_minus_malignant": 9216,
+        "jaccard": 0.005073950124149844,
+        "q": 0.95,
+        "malignant_minus_healthy_union": 0
+      },
+      "absent_in_both": 0,
+      "malignant_not_mappable": 9
+    },
+    {
+      "q": 0.9,
+      "cell_types": {
+        "malignant": 85,
+        "healthy": 8209,
+        "shared": 83,
+        "malignant_minus_healthy": 2,
+        "healthy_minus_malignant": 8126,
+        "jaccard": 0.01010839118255998,
+        "q": 0.9,
+        "malignant_minus_healthy_union": 0
+      },
+      "tissues": {
+        "malignant": 85,
+        "healthy": 9930,
+        "shared": 85,
+        "malignant_minus_healthy": 0,
+        "healthy_minus_malignant": 9845,
+        "jaccard": 0.008559919436052367,
+        "q": 0.9,
+        "malignant_minus_healthy_union": 0
+      },
+      "absent_in_both": 0,
+      "malignant_not_mappable": 11
+    },
+    {
+      "q": 0.8,
+      "cell_types": {
+        "malignant": 153,
+        "healthy": 9394,
+        "shared": 147,
+        "malignant_minus_healthy": 6,
+        "healthy_minus_malignant": 9247,
+        "jaccard": 0.015638297872340425,
+        "q": 0.8,
+        "malignant_minus_healthy_union": 0
+      },
+      "tissues": {
+        "malignant": 153,
+        "healthy": 10702,
+        "shared": 151,
+        "malignant_minus_healthy": 2,
+        "healthy_minus_malignant": 10551,
+        "jaccard": 0.014106875934230195,
+        "q": 0.8,
+        "malignant_minus_healthy_union": 0
+      },
+      "absent_in_both": 0,
+      "malignant_not_mappable": 19
+    },
+    {
+      "q": 0.7,
+      "cell_types": {
+        "malignant": 255,
+        "healthy": 10143,
+        "shared": 245,
+        "malignant_minus_healthy": 10,
+        "healthy_minus_malignant": 9898,
+        "jaccard": 0.024130798778686104,
+        "q": 0.7,
+        "malignant_minus_healthy_union": 0
+      },
+      "tissues": {
+        "malignant": 255,
+        "healthy": 11310,
+        "shared": 251,
+        "malignant_minus_healthy": 4,
+        "healthy_minus_malignant": 11059,
+        "jaccard": 0.02218490365918331,
+        "q": 0.7,
+        "malignant_minus_healthy_union": 0
+      },
+      "absent_in_both": 0,
+      "malignant_not_mappable": 31
+    },
+    {
+      "q": 0.5,
+      "cell_types": {
+        "malignant": 560,
+        "healthy": 11505,
+        "shared": 546,
+        "malignant_minus_healthy": 14,
+        "healthy_minus_malignant": 10959,
+        "jaccard": 0.04739994791214515,
+        "q": 0.5,
+        "malignant_minus_healthy_union": 0
+      },
+      "tissues": {
+        "malignant": 560,
+        "healthy": 12264,
+        "shared": 555,
+        "malignant_minus_healthy": 5,
+        "healthy_minus_malignant": 11709,
+        "jaccard": 0.04523596055098215,
+        "q": 0.5,
+        "malignant_minus_healthy_union": 0
+      },
+      "absent_in_both": 0,
+      "malignant_not_mappable": 61
+    }
+  ],
+  "pooled": [
+    {
+      "malignant": 9,
+      "healthy": 5,
+      "shared": 1,
+      "malignant_minus_healthy": 8,
+      "healthy_minus_malignant": 4,
+      "jaccard": 0.07692307692307693,
+      "q": 1
+    },
+    {
+      "malignant": 259,
+      "healthy": 169,
+      "shared": 113,
+      "malignant_minus_healthy": 146,
+      "healthy_minus_malignant": 56,
+      "jaccard": 0.35873015873015873,
+      "q": 0.95
+    },
+    {
+      "malignant": 508,
+      "healthy": 315,
+      "shared": 181,
+      "malignant_minus_healthy": 327,
+      "healthy_minus_malignant": 134,
+      "jaccard": 0.2819314641744548,
+      "q": 0.9
+    },
+    {
+      "malignant": 1164,
+      "healthy": 717,
+      "shared": 439,
+      "malignant_minus_healthy": 725,
+      "healthy_minus_malignant": 278,
+      "jaccard": 0.3044382801664355,
+      "q": 0.8
+    },
+    {
+      "malignant": 2082,
+      "healthy": 1256,
+      "shared": 812,
+      "malignant_minus_healthy": 1270,
+      "healthy_minus_malignant": 444,
+      "jaccard": 0.32145684877276326,
+      "q": 0.7
+    },
+    {
+      "malignant": 4678,
+      "healthy": 2685,
+      "shared": 2042,
+      "malignant_minus_healthy": 2636,
+      "healthy_minus_malignant": 643,
+      "jaccard": 0.3837624506671678,
+      "q": 0.5
+    }
+  ],
+  "perpatient": [
+    {
+      "patient": "59",
+      "q": 1,
+      "local": {
+        "malignant": 163,
+        "healthy": 5,
+        "shared": 5,
+        "malignant_minus_healthy": 158,
+        "healthy_minus_malignant": 0,
+        "jaccard": 0.03067484662576687
+      },
+      "atlas_cells": {
+        "malignant": 145,
+        "healthy": 2002,
+        "shared": 83,
+        "malignant_minus_healthy": 62,
+        "healthy_minus_malignant": 1919,
+        "jaccard": 0.040213178294573645
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "59",
+      "q": 0.8,
+      "local": {
+        "malignant": 459,
+        "healthy": 275,
+        "shared": 147,
+        "malignant_minus_healthy": 312,
+        "healthy_minus_malignant": 128,
+        "jaccard": 0.2504258943781942
+      },
+      "atlas_cells": {
+        "malignant": 413,
+        "healthy": 9394,
+        "shared": 379,
+        "malignant_minus_healthy": 34,
+        "healthy_minus_malignant": 9015,
+        "jaccard": 0.04019940602460755
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "59",
+      "q": 0.5,
+      "local": {
+        "malignant": 1318,
+        "healthy": 1598,
+        "shared": 432,
+        "malignant_minus_healthy": 886,
+        "healthy_minus_malignant": 1166,
+        "jaccard": 0.17391304347826086
+      },
+      "atlas_cells": {
+        "malignant": 1182,
+        "healthy": 11505,
+        "shared": 1136,
+        "malignant_minus_healthy": 46,
+        "healthy_minus_malignant": 10369,
+        "jaccard": 0.09834646350965284
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "71",
+      "q": 1,
+      "local": {
+        "malignant": 224,
+        "healthy": 5,
+        "shared": 5,
+        "malignant_minus_healthy": 219,
+        "healthy_minus_malignant": 0,
+        "jaccard": 0.022321428571428572
+      },
+      "atlas_cells": {
+        "malignant": 202,
+        "healthy": 2002,
+        "shared": 116,
+        "malignant_minus_healthy": 86,
+        "healthy_minus_malignant": 1886,
+        "jaccard": 0.05555555555555555
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "71",
+      "q": 0.8,
+      "local": {
+        "malignant": 880,
+        "healthy": 275,
+        "shared": 241,
+        "malignant_minus_healthy": 639,
+        "healthy_minus_malignant": 34,
+        "jaccard": 0.2636761487964989
+      },
+      "atlas_cells": {
+        "malignant": 796,
+        "healthy": 9394,
+        "shared": 730,
+        "malignant_minus_healthy": 66,
+        "healthy_minus_malignant": 8664,
+        "jaccard": 0.07716701902748414
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "71",
+      "q": 0.5,
+      "local": {
+        "malignant": 2665,
+        "healthy": 1598,
+        "shared": 1142,
+        "malignant_minus_healthy": 1523,
+        "healthy_minus_malignant": 456,
+        "jaccard": 0.36590836270426147
+      },
+      "atlas_cells": {
+        "malignant": 2336,
+        "healthy": 11505,
+        "shared": 2192,
+        "malignant_minus_healthy": 144,
+        "healthy_minus_malignant": 9313,
+        "jaccard": 0.18817065842561592
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "78",
+      "q": 1,
+      "local": {
+        "malignant": 151,
+        "healthy": 5,
+        "shared": 5,
+        "malignant_minus_healthy": 146,
+        "healthy_minus_malignant": 0,
+        "jaccard": 0.033112582781456956
+      },
+      "atlas_cells": {
+        "malignant": 131,
+        "healthy": 2002,
+        "shared": 69,
+        "malignant_minus_healthy": 62,
+        "healthy_minus_malignant": 1933,
+        "jaccard": 0.03343023255813953
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "78",
+      "q": 0.8,
+      "local": {
+        "malignant": 1248,
+        "healthy": 275,
+        "shared": 266,
+        "malignant_minus_healthy": 982,
+        "healthy_minus_malignant": 9,
+        "jaccard": 0.21161495624502785
+      },
+      "atlas_cells": {
+        "malignant": 1090,
+        "healthy": 9394,
+        "shared": 942,
+        "malignant_minus_healthy": 148,
+        "healthy_minus_malignant": 8452,
+        "jaccard": 0.09872144204569272
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "78",
+      "q": 0.5,
+      "local": {
+        "malignant": 4037,
+        "healthy": 1598,
+        "shared": 1537,
+        "malignant_minus_healthy": 2500,
+        "healthy_minus_malignant": 61,
+        "jaccard": 0.3750610053684724
+      },
+      "atlas_cells": {
+        "malignant": 3468,
+        "healthy": 11505,
+        "shared": 3164,
+        "malignant_minus_healthy": 304,
+        "healthy_minus_malignant": 8341,
+        "jaccard": 0.2679312388855957
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "79",
+      "q": 1,
+      "local": {
+        "malignant": 37,
+        "healthy": 5,
+        "shared": 3,
+        "malignant_minus_healthy": 34,
+        "healthy_minus_malignant": 2,
+        "jaccard": 0.07692307692307693
+      },
+      "atlas_cells": {
+        "malignant": 33,
+        "healthy": 2002,
+        "shared": 17,
+        "malignant_minus_healthy": 16,
+        "healthy_minus_malignant": 1985,
+        "jaccard": 0.00842418235877106
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "79",
+      "q": 0.8,
+      "local": {
+        "malignant": 616,
+        "healthy": 275,
+        "shared": 215,
+        "malignant_minus_healthy": 401,
+        "healthy_minus_malignant": 60,
+        "jaccard": 0.3180473372781065
+      },
+      "atlas_cells": {
+        "malignant": 552,
+        "healthy": 9394,
+        "shared": 492,
+        "malignant_minus_healthy": 60,
+        "healthy_minus_malignant": 8902,
+        "jaccard": 0.05204146393061138
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "79",
+      "q": 0.5,
+      "local": {
+        "malignant": 2483,
+        "healthy": 1598,
+        "shared": 1225,
+        "malignant_minus_healthy": 1258,
+        "healthy_minus_malignant": 373,
+        "jaccard": 0.42892156862745096
+      },
+      "atlas_cells": {
+        "malignant": 2175,
+        "healthy": 11505,
+        "shared": 2000,
+        "malignant_minus_healthy": 175,
+        "healthy_minus_malignant": 9505,
+        "jaccard": 0.17123287671232876
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "80",
+      "q": 1,
+      "local": {
+        "malignant": 215,
+        "healthy": 5,
+        "shared": 4,
+        "malignant_minus_healthy": 211,
+        "healthy_minus_malignant": 1,
+        "jaccard": 0.018518518518518517
+      },
+      "atlas_cells": {
+        "malignant": 200,
+        "healthy": 2002,
+        "shared": 110,
+        "malignant_minus_healthy": 90,
+        "healthy_minus_malignant": 1892,
+        "jaccard": 0.052581261950286805
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "80",
+      "q": 0.8,
+      "local": {
+        "malignant": 1930,
+        "healthy": 275,
+        "shared": 254,
+        "malignant_minus_healthy": 1676,
+        "healthy_minus_malignant": 21,
+        "jaccard": 0.1301896463352127
+      },
+      "atlas_cells": {
+        "malignant": 1749,
+        "healthy": 9394,
+        "shared": 1606,
+        "malignant_minus_healthy": 143,
+        "healthy_minus_malignant": 7788,
+        "jaccard": 0.16839677047289503
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "80",
+      "q": 0.5,
+      "local": {
+        "malignant": 5314,
+        "healthy": 1598,
+        "shared": 1249,
+        "malignant_minus_healthy": 4065,
+        "healthy_minus_malignant": 349,
+        "jaccard": 0.22055447642592266
+      },
+      "atlas_cells": {
+        "malignant": 4771,
+        "healthy": 11505,
+        "shared": 4526,
+        "malignant_minus_healthy": 245,
+        "healthy_minus_malignant": 6979,
+        "jaccard": 0.3851914893617021
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "81",
+      "q": 1,
+      "local": {
+        "malignant": 100,
+        "healthy": 5,
+        "shared": 5,
+        "malignant_minus_healthy": 95,
+        "healthy_minus_malignant": 0,
+        "jaccard": 0.05
+      },
+      "atlas_cells": {
+        "malignant": 87,
+        "healthy": 2002,
+        "shared": 44,
+        "malignant_minus_healthy": 43,
+        "healthy_minus_malignant": 1958,
+        "jaccard": 0.021515892420537898
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "81",
+      "q": 0.8,
+      "local": {
+        "malignant": 525,
+        "healthy": 275,
+        "shared": 185,
+        "malignant_minus_healthy": 340,
+        "healthy_minus_malignant": 90,
+        "jaccard": 0.3008130081300813
+      },
+      "atlas_cells": {
+        "malignant": 461,
+        "healthy": 9394,
+        "shared": 425,
+        "malignant_minus_healthy": 36,
+        "healthy_minus_malignant": 8969,
+        "jaccard": 0.045068928950159064
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "81",
+      "q": 0.5,
+      "local": {
+        "malignant": 2732,
+        "healthy": 1598,
+        "shared": 1322,
+        "malignant_minus_healthy": 1410,
+        "healthy_minus_malignant": 276,
+        "jaccard": 0.43949468085106386
+      },
+      "atlas_cells": {
+        "malignant": 2356,
+        "healthy": 11505,
+        "shared": 2151,
+        "malignant_minus_healthy": 205,
+        "healthy_minus_malignant": 9354,
+        "jaccard": 0.18368915456874466
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "88",
+      "q": 1,
+      "local": {
+        "malignant": 167,
+        "healthy": 5,
+        "shared": 5,
+        "malignant_minus_healthy": 162,
+        "healthy_minus_malignant": 0,
+        "jaccard": 0.029940119760479042
+      },
+      "atlas_cells": {
+        "malignant": 147,
+        "healthy": 2002,
+        "shared": 79,
+        "malignant_minus_healthy": 68,
+        "healthy_minus_malignant": 1923,
+        "jaccard": 0.03816425120772947
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "88",
+      "q": 0.8,
+      "local": {
+        "malignant": 970,
+        "healthy": 275,
+        "shared": 265,
+        "malignant_minus_healthy": 705,
+        "healthy_minus_malignant": 10,
+        "jaccard": 0.27040816326530615
+      },
+      "atlas_cells": {
+        "malignant": 823,
+        "healthy": 9394,
+        "shared": 683,
+        "malignant_minus_healthy": 140,
+        "healthy_minus_malignant": 8711,
+        "jaccard": 0.07163834696874344
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "88",
+      "q": 0.5,
+      "local": {
+        "malignant": 3443,
+        "healthy": 1598,
+        "shared": 1550,
+        "malignant_minus_healthy": 1893,
+        "healthy_minus_malignant": 48,
+        "jaccard": 0.4439988541965053
+      },
+      "atlas_cells": {
+        "malignant": 2854,
+        "healthy": 11505,
+        "shared": 2534,
+        "malignant_minus_healthy": 320,
+        "healthy_minus_malignant": 8971,
+        "jaccard": 0.21429175475687104
+      },
+      "absent_all_normal_types_and_tissues": 1,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "89",
+      "q": 1,
+      "local": {
+        "malignant": 251,
+        "healthy": 5,
+        "shared": 5,
+        "malignant_minus_healthy": 246,
+        "healthy_minus_malignant": 0,
+        "jaccard": 0.0199203187250996
+      },
+      "atlas_cells": {
+        "malignant": 220,
+        "healthy": 2002,
+        "shared": 130,
+        "malignant_minus_healthy": 90,
+        "healthy_minus_malignant": 1872,
+        "jaccard": 0.0621414913957935
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "89",
+      "q": 0.8,
+      "local": {
+        "malignant": 1347,
+        "healthy": 275,
+        "shared": 266,
+        "malignant_minus_healthy": 1081,
+        "healthy_minus_malignant": 9,
+        "jaccard": 0.19616519174041297
+      },
+      "atlas_cells": {
+        "malignant": 1193,
+        "healthy": 9394,
+        "shared": 1054,
+        "malignant_minus_healthy": 139,
+        "healthy_minus_malignant": 8340,
+        "jaccard": 0.11056330640931501
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    },
+    {
+      "patient": "89",
+      "q": 0.5,
+      "local": {
+        "malignant": 3819,
+        "healthy": 1598,
+        "shared": 1499,
+        "malignant_minus_healthy": 2320,
+        "healthy_minus_malignant": 99,
+        "jaccard": 0.3825931597753956
+      },
+      "atlas_cells": {
+        "malignant": 3291,
+        "healthy": 11505,
+        "shared": 3024,
+        "malignant_minus_healthy": 267,
+        "healthy_minus_malignant": 8481,
+        "jaccard": 0.25688073394495414
+      },
+      "absent_all_normal_types_and_tissues": 0,
+      "absent_all_normal_types_and_tissues_local_le5pct": 0
+    }
+  ]
+}
