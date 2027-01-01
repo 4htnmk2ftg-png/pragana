@@ -157,3 +157,33 @@ References:
 - Audiovisual detection at different intensities and delays: https://pmc.ncbi.nlm.nih.gov/articles/PMC6688765/
 
 Conditional mathematical analysis and experimentally refutable predictions; not empirical validation, proof of a directional acoustic optimum or an established novelty claim. Technical drafting assisted by AI; original conjectures attributed to Daniel Wanderley Pragana.
+
+
+## 9. Exploratory empirical latency-table analysis and comparison to prior experiments (2027-01-01)
+
+**Originator:** Daniel Wanderley Pragana. Technical analysis assisted by AI.
+
+### Directly analyzed electrophysiology-derived data
+
+Two public tables from Allen Institute mouse Neuropixels visual coding recordings were retrieved directly from https://github.com/AllenInstitute/neuropixels_platform_paper: `data/time_to_first_spike.csv` (Git blob SHA ee5f5b58e424c52fd4aff2335300a70e6e3dcd58) and `data/layer_info.csv` (SHA 33774b4dca1bcd50e06279f46f25726d6cff5ccc). Original publication: Siegle et al., Nature 592, 86–92 (2021), https://doi.org/10.1038/s41586-020-03171-x. The paper defines unit latency as median first-spike time across trials. These are derived unit-level latency summaries, not raw simultaneous spike trains or counts of currently excited cells. The retrieved values range 30–200 ms; the original publication describes its own latency window and selection. We join by unit ID and omit missing latency fields, pooling units without area, session, spike quality or stimulus responsiveness filters used by the paper. This is exploratory, not a replication of the published filtered analysis.
+
+99,180 distinct unit IDs; 84,387 finite latency values, 14,793 missing; zero unmatched IDs. All available latencies median 89 ms, IQR 68–112 ms.
+
+| Group | Available / all | Mean (ms) | Median (ms) | Q25–Q75 (ms) |
+|---|---:|---:|---:|---:|
+| Superficial layers 2–4 | 15,515 / 19,028 | 96.58 | 90 | 64–122 |
+| Deep layers 5–6 | 16,332 / 18,690 | 89.95 | 83 | 64–110 |
+
+Deep-minus-superficial empirical quantile shift in ms: p10 +1.6; p25 0; p50 −7; p75 −12; p90 −16. At 50 ms the cumulative fractions are 10.00% vs 8.18% (superficial vs deep); at 100 ms they are 59.30% vs 67.65%. On the 30–200 ms integer grid, the maximum superficial advantage is 2.03 percentage points at 52 ms and maximum deep advantage is 8.42 points at 99 ms. The empirical CDFs cross, inconsistent with an exact common-shape pure translation of these two pooled distributions.
+
+A descriptive grid search fitting F_deep(t)≈F_superficial(t−δ) over 30–200 ms, integer δ∈[−30,30] ms, minimizing mean squared CDF discrepancy, selects δ=−5 ms (MSE 0.001491 versus 0.002678 for δ=0). Residual discrepancy remains. Hence a fixed shared recruitment shape should not be imposed across arbitrary populations. The pooled result is not the selected-data result in Siegle et al., who reported superficial layers earlier by approximately 2.59 ms. We cannot establish what explains this difference without their area/quality/session filters and hierarchical metadata. No unit-independent inferential p-values are calculated: nesting, potential correlations, missingness and selection preclude that interpretation. No projective-vs-disparity condition or conscious perception measurement is identified here.
+
+Reproducible analysis code: https://github.com/4htnmk2ftg-png/pragana/blob/ba11230496a400067ee7b089687c139972d3d649/pesquisa/dplh-real-latency-analysis.js . The code was tested with the retrieved CSV text. No raw data are redistributed.
+
+### Independent prior experimental findings (reported results, not own reanalysis)
+
+*Functional specialisation of multisensory temporal integration in the mouse superior colliculus*, Nature Communications 16:9615 (2025), https://doi.org/10.1038/s41467-025-64600-x, directly studied extracellular neural responses to systematic audiovisual delays. Reported visual versus auditory onset median latencies 69 vs 21 ms (difference 48 ms, Fig. 2); observed vs linearly predicted preferred audiovisual delay 54±30 vs 41±32 ms; and 200-delay-selective-neuron classifier stimulus-decoding accuracy 86±4% with measured nonlinear responses vs 6±2% with synthetic linear sums (Fig. 5A). These are the authors' published findings, not freshly calculated from their dataset in this note. Their preprocessed spike data are deposited at https://doi.org/10.25418/crick.28685360.v1, not downloaded or reanalyzed here.
+
+These results precede the present proposal and provide empirical evidence for population encoding of audiovisual delays, with nonlinear interactions beyond linear overlap. This is supportive of the general motif but not a new discovery or a demonstration of the proposed projective/depth timing mechanism. Neither the Allen tables nor the audiovisual study validates a universal timing constant, subjective temporal experience, the 120°/240° acoustic optimum, or the specific inverse recruitment equation for 2D/3D cue channels.
+
+**Status:** partial support for general empirical premises and a descriptive counterexample to universal common-shape shift; the central DPLH causal mechanism is not yet validated. Future evaluation needs simultaneous population data with independently varied 2D/depth cue timing, matching by condition and animal/session, and behavioural outcomes.
