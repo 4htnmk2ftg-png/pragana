@@ -1,0 +1,2 @@
+patient,gene,min_cluster_prevalence,all_tumor_prevalence,max_TME_normal_prevalence,max_HPA_tissue_nTPM,max_HPA_cell_nCPM
+81,TERT,0.689655,0.894737,0.014423,0.2,12.1
