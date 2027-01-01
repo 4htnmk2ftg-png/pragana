@@ -147,3 +147,35 @@ Esses achados fornecem apoio independente à existência de codificação popula
 Segundo relato do proponente Daniel Wanderley Pragana, a hipótese surgiu de um experimento mental próprio, antes de ele conhecer os estudos empíricos aqui discutidos. Sua dedução inicial relacionou o processamento simultâneo de informações projetivas e tridimensionais, a defasagem entre elas, a quantidade de neurônios recrutados e suas possíveis consequências para a percepção temporal, a localização espacial e os reflexos. Posteriormente acrescentou a complementaridade audiovisual e a sobreposição de impulsos.
 
 O primeiro registro público desta formulação consta no commit de 01/01/2027 d2ea1a97eb7657d7b14b507595e378024ea98319. A investigação subsequente utilizou literatura científica já existente, formalização matemática, simulação e análise exploratória de métricas neuronais reais. A sequência distingue a origem intelectual relatada pelo proponente da avaliação posterior de suas premissas; as referências anteriores continuam devidamente atribuídas aos seus autores. A formulação independente é um relato de autoria e não prova prioridade científica, inexistência de trabalhos anteriores, confirmação causal ou validação integral. A redação e a investigação técnica foram auxiliadas por IA.
+
+
+## Adendo 1.5 — Evidência específica da estereopsia e registros disponíveis (01/01/2027)
+
+**Objetivo:** confrontar a previsão de defasagem entre informação projetiva/monoscópica e sinal de profundidade binocular com experimentos que empregaram disparidade real. Os resultados abaixo são resultados reportados pelos autores, não uma nova reanálise de spikes ou EEG brutos.
+
+### 1. Humanos: EEG simultâneo a uma tarefa 2D/3D
+
+Duan, Thatte, Yaklovleva e Norcia (2021), NeuroImage 237:118139, https://doi.org/10.1016/j.neuroimage.2021.118139, estudaram respostas evocadas por versões monoscópicas e estereoscópicas de cenas, incluindo padrões de pontos. Na Fig. 7 (N=50), a atividade dependente de disparidade emergiu por volta de 100 ms após o início da imagem. A resposta inicial à imagem começou aproximadamente 50 ms antes. A diferença operacional reportada é, portanto, aproximadamente 50 ms. As amplitudes das respostas dependentes de disparidade entre 150–300 ms e 300–500 ms apresentaram correlação de medidas repetidas com a exatidão da tarefa 2D/3D (r=0,36 e 0,40 respectivamente, p<0,001 em ambos). A atividade anterior, de 50–100 ms, não apresentou associação significativa (r=−0,09; p>0,05). EEG/GFP não mede diretamente quantidade de células despolarizadas e correlação não demonstra causalidade nem que o atraso seja utilizado como relógio.
+
+Dados e estímulos públicos indicados pelos autores: https://osf.io/hqgvf/. O acesso aos arquivos neste ambiente não foi obtido; o resultado não foi recalculado a partir das séries de EEG.
+
+### 2. Macacos: registros de unidades MT e V4 durante estereogramas
+
+O estudo *Specialized contributions of mid-tier stages of dorsal and ventral pathways to stereoscopic processing in macaque* (2021), eLife 10:e58749, https://doi.org/10.7554/eLife.58749, comparou 83 unidades de MT e 78 de V4 com estereogramas de pontos aleatórios correlacionados. O tempo até metade da amplitude final de seletividade de disparidade (sDDI, janelas de 10 ms) foi 78 ms em MT e 101 ms em V4: diferença de 23 ms, ou aumento relativo de 29,5%. Amplitudes finais de 0,18 e 0,13; diferenças de latência p=0,0083 e de amplitude p<0,0001, segundo os autores. Isso demonstra latências distintas entre duas populações relacionadas à estereopsia, **não** processamento 2D versus 3D isolado; ambas codificam disparidade. Fonte de dados Fig. 8 (curvas médias, não spikes individuais): https://cdn.elifesciences.org/articles/58749/elife-58749-fig8-data1-v2.csv. Acesso ao CSV não foi obtido; não se reivindica ajuste próprio das curvas.
+
+### 3. Achado mais diretamente comparável e evidência contrária à universalidade
+
+Duan et al. discutem medidas prévias de Durand, Celebrini e Trotter (2007), https://doi.org/10.1093/cercor/bhl050: atraso médio relativo ao início da resposta celular de 77 ms para seletividade de disparidade, contra 9 ms para seletividade de orientação (diferença descritiva de 68 ms). Esses valores são citados conforme a revisão/discussão do artigo de Duan, não reestimados dos spikes. O artigo de Duan também relata um estudo em V2 com resposta inicial em aproximadamente 30 ms e divergência por disparidade em aproximadamente 125 ms (diferença aproximada de 95 ms), mas essa comparação é indireta e tem critério diferente.
+
+Por outro lado, Caziot et al. (2015), https://doi.org/10.1037/xhp0000066, encontraram disponibilidade comportamental inicial comparável para discriminação de luminância e disparidade, com evolução de precisão diferente. Isso impede assumir um atraso universal 2D→3D e destaca a distinção entre disponibilidade comportamental, latência de resposta, seletividade, integração e consciência.
+
+### 4. Conjuntos para reanálise futura
+
+- EEG 2D/3D e estímulos: https://osf.io/hqgvf/ (comparação mais direta).
+- Curvas populacionais sDDI temporal MT/V4: https://doi.org/10.7554/eLife.58749 (fonte Fig. 8).
+- Registros de segmentação por disparidade, luminância, textura e movimento em macaco: https://doi.org/10.6078/D1313P (arquivo MAT de aproximadamente 104 MB; portal exige acesso autenticado para download).
+- Dados de 1.007 neurônios com curvas de sintonia de disparidade de V1/V2/MT: https://github.com/eacooper/FisherInformationInV1V2MT_PLOSCB (associados a https://doi.org/10.1371/journal.pcbi.1011783). Úteis para seletividade, mas as curvas agregadas de taxa de disparos não identificam, isoladamente, latência ou recrutamento temporal.
+
+### 5. Avaliação
+
+Há apoio experimental específico às premissas de defasagem de seletividade e associação de atividade relacionada à disparidade com desempenho perceptivo. As diferenças de 23, ~50, 68 e ~95 ms usam métricas, espécies e condições diferentes; NÃO devem ser agrupadas como estimativa única nem usadas como constante fisiológica. Ainda faltam a reanálise direta dos registros estereoscópicos, a manipulação independente do atraso 2D/3D, prova de relação causal com percepção do tempo, comprovação do código de recrutamento proposto, e vantagem auditiva 4h/8h. Este adendo documenta avaliação crítica de evidência experimental prévia e identificação de fontes, não validação integral ou nova descoberta desses resultados. Mantém-se a declaração de origem dedutiva independente conforme relato do proponente, sem reivindicação de prioridade dos achados anteriores.
