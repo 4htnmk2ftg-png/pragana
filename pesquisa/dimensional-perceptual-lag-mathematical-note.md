@@ -71,3 +71,36 @@ A fixed difference between two delayed channels for the same event does not enco
 - A Second Introduction to the Neurobiology of Interval Timing (2024): https://pubmed.ncbi.nlm.nih.gov/38918343/
 
 The present analysis is a conditional derivation and an experimental proposal, not evidence for causality in the brain. No systematic priority claim is made. No additional open license is granted by this document.
+
+## 7. Addendum — Population recruitment as a candidate temporal code (2027-01-01)
+
+**Clarification by the originator, Daniel Wanderley Pragana:** “no volume de neuronios ativado!!!” (the volume/number of activated neurons, rather than the depolarization amplitude of an individual neuron).
+
+Let P and D denote functionally defined, potentially overlapping neuronal populations associated with projective and depth-related cues. For each i, define a cue-related onset latency L_i, recruitable population size M_i and cumulative distribution F_i of recruitment times relative to L_i, where F_i(s)=0 for s≤0. The expected cumulative count of distinct neurons reaching a predefined activation criterion by t is
+
+    C_i(t)=M_i F_i(t−L_i).
+
+This is distinct from spike amplitude, instantaneous active count, and anatomical volume. For identical recruitment functions F and matched capacity M, an earlier onset L_P<L_D implies C_P(t)≥C_D(t) by monotonicity of F, strictly when F increases across the relevant interval. This theorem does not assume that projective information is invariably earlier; labels can be exchanged. Matched recruitment characteristics are hypotheses to be tested, not established facts.
+
+For a simple saturating exponential F(s)=1−exp(−s/τ) when s>0, after both onsets, let Δ=L_D−L_P>0 and normalized fractions f_i=C_i/M. Then
+
+    1−f_P = exp(−(t−L_P)/τ)
+    1−f_D = exp(−(t−L_D)/τ)
+    (1−f_D)/(1−f_P) = exp(Δ/τ)
+    Δ = τ ln[(1−f_D)/(1−f_P)].
+
+Thus, under known common τ and reliable normalization, differential population recruitment can mathematically encode an onset difference independently of the common sampling time. This gives a concrete candidate population code for the delay, not proof of its neural implementation. Near saturation the inverse becomes noise-sensitive (derivatives with respect to the fractions scale as τ/(1−f_i)). Different rates and capacities create confounding; estimate each independently, and do not infer delay from an uncalibrated count difference. A general monotone F also permits Δ=F⁻¹(f_P)−F⁻¹(f_D) when F is known and invertible.
+
+Illustrative values (not data): M=1000, τ=20 ms, L_P=0, L_D=20 ms. At t=40 ms, exact expected cumulative counts are 864.6647 and 632.1206 respectively; substituting exact fractions in the inverse returns 20 ms.
+
+If activation lasts h rather than persisting, the expected instantaneous active count for a single activation of fixed duration is
+
+    A_i(t)=M_i[F_i(t−L_i)−F_i(t−L_i−h)].
+
+Unlike C_i, A_i is not generally monotonic; the later population can become more active once the earlier response decays. Unequal populations, recruitment rates, gain, inhibition, and overlapping cue representations also invalidate a universal ordering claim. For physical volume, spatial coverage and cellular density must be estimated separately. Optical population responses, EEG and fMRI signals are not direct counts of activated neurons. These qualifications preserve the distinction between what arrives first, how many cells have responded, and how many remain active.
+
+**New empirical prediction:** after independent calibration of cue recruitment curves, normalized population imbalance will predict experimentally manipulated timing offsets in held-out trials and may explain timing judgments and sensorimotor performance beyond contrast, task difficulty, temporal marker structure and decision bias. Use orthogonally manipulated offsets and cue strengths, a matched activation criterion, simultaneous population recordings with appropriate spatial and temporal resolution, and separate cumulative and instantaneous measures. Employ established datasets or ethically approved recordings where feasible. Cross-validate predictions across offsets, observers, and cue configurations; compare with marker-only, gain-driven, and non-latency models. If calibrated population imbalance fails to predict independently measured latency differences, or behavioral effects are accounted for by competing models, the proposed mechanism is weakened.
+
+Relevant context: https://doi.org/10.1152/jn.00698.2007 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4015334/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC1851689/ . These studies motivate measuring population activity and decoding; they do not establish the specific hypothesis.
+
+The originator's clarification concerns recruitment count; a single-neuron temporal-summation model is not the central claim. This addendum establishes conditional mathematical consistency only, not in vivo confirmation.
